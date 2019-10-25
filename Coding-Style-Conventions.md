@@ -81,3 +81,17 @@ class _PrivateClass:  # This class is supposed to be accessed only within the sa
     def _private_method(self):
         pass
 ```
+
+## Specify `timeout=600` option to `study.optimize(...)` method in examples.
+
+Since the official [examples](https://github.com/pfnet/optuna/tree/master/examples) are executed by daily CIs, we would like to ensure that each example finishes in a reasonable amount of time.
+
+### Example
+
+```python
+def objective(trial):
+    ...
+
+study = study.create_study()
+study.optimize(objective, n_trials=100, timeout=600)
+```
