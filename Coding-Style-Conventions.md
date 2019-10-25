@@ -10,10 +10,74 @@
 
 # Optuna Specific Conventions
 
-### [MUST] Block and inline comments are supposed to be sentence(s)
+## Block and inline comments are supposed to be sentence(s).
 
 ```python
 # This is a good example.
 # bad example
 # Bad example
+```
+
+## Don't use type hint in examples.
+
+For simplicity.
+
+### Good Example
+
+```python
+def objective(trial):
+    ...
+```
+
+### Bad example
+
+```python
+def objective(trial):
+    # type: (optuna.trial.Trial) -> float
+    ...
+```
+
+## Add `_` prefix to the names of private methods, functions, fields, and classes.
+
+### Example
+
+```python
+class PublicClass:  # This class is exposed to external libraries.
+    def __init__(self):
+        self.public_field = 10            # This field is supposed to be accessed from other libraries.
+        self._package_private_field = 20  # This field is supposed to be accessed only within the same library.
+        self._private_field = 30          # This field is supposed to be accessed only within the same class.
+
+    def public_method(self):
+        pass
+
+    def _package_private_method(self):
+        pass
+
+    def _private_method(self):
+        pass
+
+
+class _PackagePrivateClass:  # This class is supposed to be accessed only within the same library.
+    def __init__(self):
+        self.package_private_field = 10  # This field can be accessed from any place within the same library.
+        self._private_field = 20         # This field is supposed to be accessed only within the same class.
+
+    def package_private_method(self):
+        pass
+
+    def _private_method(self):
+        pass
+
+
+class _PrivateClass:  # This class is supposed to be accessed only within the same module.
+    def __init__(self):
+        self.package_private_field = 10  # This field can be accessed from any place within the same module.
+        self._private_field = 20         # This field is supposed to be accessed only within the same class.
+
+    def package_private_method(self):
+        pass
+
+    def _private_method(self):
+        pass
 ```
