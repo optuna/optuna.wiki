@@ -114,7 +114,7 @@ Prefer `pytest` unittest with standard assertions over `unittest` tests.
 ```python
 def test_foo():
     ...
-    assert is_successful
+    assert actual == expected
 ```
 
 ### Bad example
@@ -122,5 +122,5 @@ def test_foo():
 ```python
 def TestFoo(unittest.testcase):
     def test_foo(self):
-        `unittest.TestCase.assertEqual(actual, expected)`
+        unittest.TestCase.assertEqual(actual, expected)
 ```
