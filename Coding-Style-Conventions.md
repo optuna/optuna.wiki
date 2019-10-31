@@ -105,4 +105,22 @@ class _PrivateClass:  # This class is supposed to be accessed only within the sa
         pass
 ```
 
-## 
+## Testing
+
+Prefer `pytest` unittest with standard assertions over `unittest` tests.
+
+### Good Example
+
+```python
+def test_foo():
+    ...
+    assert is_successful
+```
+
+### Bad example
+
+```python
+def TestFoo(unittest.testcase):
+    def test_foo(self):
+        `unittest.TestCase.assertEqual(actual, expected)`
+```
