@@ -18,6 +18,29 @@
 # Bad example
 ```
 
+## Empty lines after type hints.
+
+For consistency.
+
+### Good Example
+
+```python
+def get_study():
+    # type: (None) -> optuna.study.Study
+
+    study = ...
+```
+
+### Bad example
+
+```python
+def get_study():
+    # type: (None) -> optuna.study.Study
+    study = ...
+    ...
+```
+
+
 ## Don't use type hint in examples.
 
 For simplicity.
@@ -81,3 +104,5 @@ class _PrivateClass:  # This class is supposed to be accessed only within the sa
     def _private_method(self):
         pass
 ```
+
+## 
