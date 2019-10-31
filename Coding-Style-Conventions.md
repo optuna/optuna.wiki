@@ -123,5 +123,5 @@ def test_foo():
 def TestFoo(unittest.testcase):
     def test_foo(self):
         ...
-        unittest.TestCase.assertEqual(actual, expected)
+        self.assertEqual(actual, expected)
 ```
