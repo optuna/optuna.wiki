@@ -120,7 +120,7 @@ def test_foo():
 ### Bad example
 
 ```python
-def TestFoo(unittest.testcase):
+def TestFoo(unittest.Testcase):
     def test_foo(self):
         ...
         self.assertEqual(actual, expected)
