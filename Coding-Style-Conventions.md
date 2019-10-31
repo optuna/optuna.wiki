@@ -107,7 +107,7 @@ class _PrivateClass:  # This class is supposed to be accessed only within the sa
 
 ## Testing
 
-Prefer `pytest` unittest with standard assertions over `unittest` tests.
+Prefer `pytest` unittest with standard assertions over `unittest` tests. 
 
 ### Good Example
 
@@ -125,3 +125,5 @@ def TestFoo(unittest.testcase):
         ...
         self.assertEqual(actual, expected)
 ```
+
+Similarly, prefer `pytest.raises` for testing expected errors.
