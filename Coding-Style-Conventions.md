@@ -138,14 +138,14 @@ Please refer to [the Sphinx document](https://www.sphinx-doc.org/en/master/usage
 class Foo:
     """This is Foo class.
    
-     .. versionadded:: 0.19.0
+     .. versionadded:: 0.18.0
 
     """
 
     def bar(self, baz=None):
         """This is bar method.
          
-        .. versionadded:: 0.18.0
+        .. versionadded:: 0.19.0
 
         Args:
             baz:
