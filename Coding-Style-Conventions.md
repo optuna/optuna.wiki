@@ -128,7 +128,7 @@ def TestFoo(unittest.Testcase):
 
 Similarly, prefer `pytest.raises` for testing expected errors.
 
-## Add `versionadded` directive to the doc of new features (e.g., classes, fields, methods, arguments)
+## Write `versionadded` directive to the doc of new features (e.g., classes, fields, methods, arguments)
 
 Please refer to [the Sphinx document](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-versionadded) for the detail of the directive.
 
