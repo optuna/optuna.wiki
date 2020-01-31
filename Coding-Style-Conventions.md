@@ -29,6 +29,13 @@ def get_study():
     # type: (None) -> optuna.study.Study
 
     study = ...
+
+
+def get_trials():
+    # type: (None) -> optuna.trial.Trial
+    """Return a list of trials."""
+
+    trials = ...
 ```
 
 ### Bad example
@@ -38,6 +45,12 @@ def get_study():
     # type: (None) -> optuna.study.Study
     study = ...
     ...
+
+
+def get_trials():
+    # type: (None) -> optuna.trial.Trial
+    """Return a list of trials."""
+    trials = ...
 ```
 
 
