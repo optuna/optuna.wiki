@@ -54,75 +54,71 @@ Look at the existing Optuna integration modules, and review other popular Open S
 ## Why this is cool
 You’ll work with both Optuna and other Open Source projects, and each integration module you create will make both Optuna and the other project more useful. Build relationships with coders in a top tier startup in Japan.
 
-# Implement a pruner based on learning curve prediction (c.f., -- Yanase https://github.com/microsoft/nni/blob/master/docs/en_US/Assessor/CurvefittingAssessor.md)
+# Implement a pruner based on learning curve prediction
 
-OptunaにはPruningという、Trialの中間結果（e.g., ニューラルネットワークの学習曲線）を見て、見込みのないTrialを取りやめる機能がある
-Optuna has a feature called pruning, which automatically stops unpromising trials at the early stages of the training.
-本タスクでは、これまでの中間結果から最終結果を予測する機能と、その予測に基づいてTrialを止めるかどうか判断する機能を持つPrunerを実装する
-We would like to create a new pruner based on learning curve prediction. It has following features:
+Optuna has a feature called pruning, which automatically stops unpromising trials at the early stages of the training. We would like to create a new pruner based on learning curve prediction. It consists of following two functionalities:
 - predict final scores from intermediate scores,
 - determine whether the current trial should be pruned based on the prediction.
-予測に基づくPruningのアルゴリズムには、例えば（http://aad.informatik.uni-freiburg.de/papers/15-IJCAI-Extrapolation_of_Learning_Curves.pdf）や () がある。(複数あげたほうが良い？）
+
 Candidate algorithms of learning curve prediction are as follows:
 - http://aad.informatik.uni-freiburg.de/papers/15-IJCAI-Extrapolation_of_Learning_Curves.pdf
-- ...
-実行速度、予測の正確性の観点から、実用的なPrunerを実装する
+- (TBD)
 We’d like to implement a practical pruner in terms of execution speed and accuracy of prediction.
-（分散実行という要件もあった…）
+
 # Mentors
-(どれも担当できるチームメンバ全員書くのでは？ つまり Crissman-san, Vincent-san, Yanase)
+@Crissman, @hvy, @toshihikoyanase
+
 # Difficulty and Requirements
 Medium - Hard
 You need know:
-Python
-Numpy
-Machine Learning code basics
+- Python
+- Machine Learning code basics
+
 # First Steps
-既存のPrunerの実装を確認する
 Read the implementation of the existing pruners (e.g., MedianPruner and SuccessiveHalvingPruner).
-Learning Curveを線形回帰で予測するカスタムPrunerを作る（例えば、線形回帰して既存のBest Scoreを下回るなら、枝刈りする）
 You are encouraged to create a sample pruner, e.g., a pruner which predicts learning curves using linear regressors. 
-論文(http://aad.informatik.uni-freiburg.de/papers/15-IJCAI-Extrapolation_of_Learning_Curves.pdf) を読んでアルゴリズムを理解する
 Read the algorithm proposed in the paper (http://aad.informatik.uni-freiburg.de/papers/15-IJCAI-Extrapolation_of_Learning_Curves.pdf).
-設計案を複数作る
 Create some code designs.
+
 # Why this is cool
-Challenge: Learning curve predictionの実行時間を抑え、HPO全体でみたときにタスクを高速化すること
-特定のタスクに依存しないアルゴリズムの実装
-コメント
-TrialのSuspend /. Resumeが無いとOptunaに実装できないのではという気がしてきた
-SHAのときと同じように suspend を promoteに置き換えればよいか
+- TBD
 
 # Implement a sampler based on GP-BO without heavy dependencies--Sano-san
 
 # Description
-Optuna ではサンプリングアルゴリズムを切り替えることができる。Gaussian Process もサポートされているものの、skopt をラップする形になっている。
-本タスクでは拡張性の高い Gaussian Process ベースの sampler class を実装する。
-要件
-compatible with the basic parameter types of Optuna: float (uniform), integer, categorical, discrete float, and log-scale of float,
-compatible with distributed optimization,
-Kernels of Gaussian Process are customizable
-Optional
-Based on the class above, implement state-of-the-art bayesian optimization algorithms such as:
-Bayesian Optimization with Unknown Search Space
-Scalable Global Optimization via Local Bayesian Optimization
+Optuna supports multiple sampling algorithms such as TPE or CMA-ES. Although Bayesian Optimization based on Gaussian Process (GP-BO), which is one of most popular algorithms for hyperparameter optimization, is also supported, it internally invokes scikit-optimize. Having Optuna’s own implementation of GP-BO instead of wrapping another library would make Optuna more efficient and extensible. 
+
+In this project, you will implement a new sampler class based on GP-BO. The sampler should meet the following requirements:
+- the sampler is a subclass of `optuna.samplers.BaseSampler`,
+- the sampler shows comparable performance with TPE (the default algorithm of Optuna) on multiple benchmark tasks, without tuning any hyper-hyper parameter,
+- the sampler is compatible with the basic parameter types of Optuna: float (uniform), integer, categorical, discrete float, and log-scale of float,
+- the sampler is compatible with distributed optimization,
+- kernels and acquisition function of the sampler are customizable,
+
+[Optional] Based on the new sampler class, you are encouraged to implement state-of-the-art Bayesian optimization algorithms such as:
+- [Bayesian Optimization with Unknown Search Space](https://arxiv.org/abs/1910.13092)
+- [Scalable Global Optimization via Local Bayesian Optimization](https://arxiv.org/abs/1910.01739)
+
+
 # Mentors
-全員？
+TBD
+
 # Difficulty and Requirements
 Medium - Hard
 You need to know:
-Python
-The theory of bayesian optimization
-# First Steps
-Try Optuna.
-Go through the document and/or implementation of samplers and understand how to implement a sampling algorithm. You are encouraged to write an example of sampler class implementing either of the following algorithms and share it with us. The class should inherit optuna.samplers.BaseSampler. The class may not be production-ready, i.e., it may be incompatible with categorical kernels, custom acquisition functions, or distributed optimization.
-simple Bayesian Optimization based on Gaussian Process,
-BOHB
-Population-based Training
-Bayesian Optimization with Unknown Search Space
-Scalable Global Optimization via Local Bayesian Optimization
-any other state-of-the-art algorithm for hyperparameter optimization
+- Python
+- The theory of Bayesian optimization
 
-（実装しながら非自明な箇所を開発者とディスカッションできると良さそう）
+# First Steps
+- Try Optuna.
+- Go through the document and/or implementation of samplers and understand how to implement a sampling algorithm. You are encouraged to write an example of a sampler class implementing either of the following algorithms and share it with us. The class may not be production-ready, i.e., it may be incompatible with categorical kernels, custom acquisition functions, or distributed optimization.
+  - simple Bayesian Optimization based on Gaussian Process,
+  - [BOHB](https://arxiv.org/abs/1807.01774),
+  - [Population-based Training](https://arxiv.org/abs/1711.09846),
+  - [Bayesian Optimization with Unknown Search Space](https://arxiv.org/abs/1910.13092),
+  - [Scalable Global Optimization via Local Bayesian Optimization](https://arxiv.org/abs/1910.01739),
+  - any other state-of-the-art algorithm for hyperparameter optimization
+
+
 # Why this is cool
-Challenging: 複雑な gaussian process & bayesian optimization の仕組みをシンプルで拡張性の高いインタフェースに落とす
+TBD
