@@ -54,33 +54,7 @@ Look at the existing Optuna integration modules, and review other popular Open S
 ## Why this is cool
 You’ll work with both Optuna and other Open Source projects, and each integration module you create will make both Optuna and the other project more useful. Build relationships with coders in a top tier startup in Japan.
 
-# Implement a pruner based on learning curve prediction
-
-Optuna has a feature called pruning, which automatically stops unpromising trials at the early stages of the training. We would like to create a new pruner based on learning curve prediction. It performs the following two functions:
- * predict final scores from intermediate scores,
- * determine whether the current trial should be pruned based on the prediction.
-Here is a candidate algorithms of learning curve prediction: http://aad.informatik.uni-freiburg.de/papers/15-IJCAI-Extrapolation_of_Learning_Curves.pdf
-## Mentors
-Crissman-san, Vincent-san, Yanase
-## Difficulty and Requirements
-**Medium to Hard**
-You need know:
-* Python
-* Numpy
-* Machine Learning code basics
-## First Steps
-* Read the implementation of the existing pruners (e.g., MedianPruner and SuccessiveHalvingPruner).
-* You are encouraged to create a sample pruner, e.g., a pruner which predicts learning curves using linear regressors. 
-* Read the algorithm proposed in the paper (http://aad.informatik.uni-freiburg.de/papers/15-IJCAI-Extrapolation_of_Learning_Curves.pdf).
-* Read the author implementation (https://github.com/automl/pylearningcurvepredictor).
-* Check a dataset for learning curve prediction (https://github.com/automl/LCBench).
-
-## Why this is cool
-By implementing a new pruner for Optuna, you’ll learn about the 
-Challenge: Learning curve predictionの実行時間を抑え、HPO全体でみたときにタスクを高速化すること
-特定のタスクに依存しないアルゴリズムの実装
-
-# Implement a sampler based on GP-BO without heavy dependencies
+# Implement a GP-BO-based sampler for Optuna
 
 ## Description
 Optuna supports multiple sampling algorithms such as TPE or CMA-ES. Although Bayesian Optimization based on Gaussian Process (GP-BO), which is one of most popular algorithms for hyperparameter optimization, is also supported, it internally invokes scikit-optimize. Having Optuna’s own implementation of GP-BO instead of wrapping another library would make Optuna more efficient and extensible. 
@@ -107,14 +81,15 @@ You need to know:
 * Theory of bayesian optimization
 
 ## First Steps
-Try Optuna.
 Go through the document and/or implementation of samplers and understand how to implement a sampling algorithm. You are encouraged to write an example of a sampler class implementing either of the following algorithms and share it with us. The class may not be production-ready, i.e., it may be incompatible with categorical kernels, custom acquisition functions, or distributed optimization.
-* simple Bayesian Optimization based on Gaussian Process,
-* BOHB,
-* Population-based Training,
-* Bayesian Optimization with Unknown Search Space,
-* Scalable Global Optimization via Local Bayesian Optimization,
+
+Some practice sampler classes you could write:
+* simple Bayesian Optimization based on Gaussian Process
+* BOHB
+* Population-based Training
+* Bayesian Optimization with Unknown Search Space
+* Scalable Global Optimization via Local Bayesian Optimization
 * any other state-of-the-art algorithm for hyperparameter optimization
 
 ## Why this is cool
-TBD
+This is a challenging project that will require building simple, scalable interfaces for complex gaussian processes and bayesian optimization mechanisms. You’ll learn how to design interfaces and gain practical understanding of how bayesian optimization and gaussian processes work. Build relationships with coders in a top tier startup in Japan.
