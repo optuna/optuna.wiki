@@ -1,4 +1,20 @@
-# Optuna documentation and technical writing
+# Optuna
+
+Optuna is an open source hyperparameter optimization framework to automate hyperparameter search. Optuna provides eager search spaces for automated search for optimal hyperparameters using Python conditionals, loops, and syntax, state-of-the-art algorithms to efficiently search large spaces and prune unpromising trials for faster results, and easy parallelization for hyperparameter searches over multiple threads or processes without modifying code.
+
+## Getting Started
+
+For coding on Optuna, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful.
+
+##Projects
+
+[Create Optuna Documentation and Technical Writing](#create-optuna-documentation-and-technical-writing)
+
+[Add Integration Modules for Other Open Source Projects](#integration-modules-for-other-open-sources-projects)
+
+[Implement a GP-BO-based sampler for Optuna](#implement-a-gp-bo-based-sampler-for-optuna)
+
+# Create Optuna Documentation and Technical Writing
 
 Revise and update the Optuna documentation to make it more helpful for users. Some ideas are:
 * Create a tutorial about user-defined pruners
@@ -29,7 +45,7 @@ Survey the Optuna documentation and compare with documentation for other hyperpa
 Hyperparameter optimization is critical to many complex algorithms, and many users are not aware that automated programs like Optuna are available. By improving the Optuna documentation, you will help users understand how to improve the performance of their algorithms without doing fiddly manual tuning. Learn to work with self-documenting code in a large open-source project. Build relationships with coders in a top tier startup in Japan.
 
 
-# Create integration modules for other Open Source projects
+# Add Integration Modules for Other Open Source Projects
 
 Optuna has integration modules for PyTorch, TensorFlow, Keras, SciKit-Learn, and several other Open Source projects. We would like to increase the number of Open Source projects for which Optuna has a custom module to allow for easy integration. This could include creating pruner integrations similar to the existing modules or making new integrations, such as implementing a callback to export data to another framework like MLFlow or TensorBoard.
 
