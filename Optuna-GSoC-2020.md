@@ -6,7 +6,7 @@ Optuna is an open source hyperparameter optimization framework to automate hyper
 
 For coding on Optuna, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful.
 
-##Projects
+## Projects
 
 [Create Optuna Documentation and Technical Writing](#create-optuna-documentation-and-technical-writing)
 
