@@ -83,8 +83,8 @@ In this project, you will implement a new sampler class based on GP-BO. The samp
 * kernels and acquisition function of the sampler are customizable,
 
 [Optional] Based on the new sampler class, you are encouraged to implement state-of-the-art bayesian optimization algorithms such as:
-* Bayesian Optimization with Unknown Search Space
-* Scalable Global Optimization via Local Bayesian Optimization
+* [Bayesian Optimization with Unknown Search Space](https://arxiv.org/abs/1910.13092)
+* [Scalable Global Optimization via Local Bayesian Optimization](https://arxiv.org/abs/1910.01739)
 
 ## Mentors
 TBD
@@ -101,10 +101,10 @@ Go through the document and/or implementation of samplers and understand how to 
 
 Some practice sampler classes you could write:
 * simple Bayesian Optimization based on Gaussian Process
-* BOHB
-* Population-based Training
-* Bayesian Optimization with Unknown Search Space
-* Scalable Global Optimization via Local Bayesian Optimization
+* [BOHB](https://arxiv.org/abs/1807.01774)
+* [Population-based Training](https://arxiv.org/abs/1711.09846)
+* [Bayesian Optimization with Unknown Search Space](https://arxiv.org/abs/1910.13092)
+* [Scalable Global Optimization via Local Bayesian Optimization](https://arxiv.org/abs/1910.01739)
 * any other state-of-the-art algorithm for hyperparameter optimization
 
 ## Why this is cool
