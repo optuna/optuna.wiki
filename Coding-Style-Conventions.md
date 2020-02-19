@@ -25,6 +25,18 @@ For consistency.
 ### Good Example
 
 ```python
+def get_study() -> optuna.study.Study:
+
+    study = ...
+
+
+def get_trials() -> optuna.trial.Trial:
+    """Return a list of trials."""
+
+    trials = ...
+
+
+# Type comments.
 def get_study():
     # type: (None) -> optuna.study.Study
 
@@ -41,6 +53,16 @@ def get_trials():
 ### Bad example
 
 ```python
+def get_study() -> optuna.study.Study:
+    study = ...
+
+
+def get_trials() -> optuna.trial.Trial:
+    """Return a list of trials."""
+    trials = ...
+
+
+# Type comments.
 def get_study():
     # type: (None) -> optuna.study.Study
     study = ...
