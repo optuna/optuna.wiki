@@ -4,7 +4,7 @@
   - As an exception, we extend the maximum line length to 99 characters.
 - We have some additional, project-specific conventions.
   - Please refer to "Optuna Specific Conventions" section for the details.
-- We use comment-style type annotation for compatibility with Python 2:
+- We use type hints that are compatibility with Python 3.5:
   - [PEP484](https://www.python.org/dev/peps/pep-0484/)  
   - [Syntax cheat sheet](http://mypy.readthedocs.io/en/latest/cheat_sheet.html)
 
