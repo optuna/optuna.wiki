@@ -18,7 +18,7 @@
 # Bad example
 ```
 
-## An empty line after function/class definition.
+## An empty line after a function/class definition.
 
 For consistency.
 
