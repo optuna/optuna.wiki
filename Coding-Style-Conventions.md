@@ -18,7 +18,7 @@
 # Bad example
 ```
 
-## Empty lines after type hints.
+## An empty line after function/class name definition.
 
 For consistency.
 
@@ -34,20 +34,6 @@ def get_trials() -> optuna.trial.Trial:
     """Return a list of trials."""
 
     trials = ...
-
-
-# Type comments.
-def get_study():
-    # type: (None) -> optuna.study.Study
-
-    study = ...
-
-
-def get_trials():
-    # type: (None) -> optuna.trial.Trial
-    """Return a list of trials."""
-
-    trials = ...
 ```
 
 ### Bad example
@@ -58,19 +44,6 @@ def get_study() -> optuna.study.Study:
 
 
 def get_trials() -> optuna.trial.Trial:
-    """Return a list of trials."""
-    trials = ...
-
-
-# Type comments.
-def get_study():
-    # type: (None) -> optuna.study.Study
-    study = ...
-    ...
-
-
-def get_trials():
-    # type: (None) -> optuna.trial.Trial
     """Return a list of trials."""
     trials = ...
 ```
