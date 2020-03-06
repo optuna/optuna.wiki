@@ -18,7 +18,7 @@
 # Bad example
 ```
 
-## An empty line after function/class name definition.
+## An empty line after function/class definition.
 
 For consistency.
 
@@ -63,8 +63,7 @@ def objective(trial):
 ### Bad example
 
 ```python
-def objective(trial):
-    # type: (optuna.trial.Trial) -> float
+def objective(trial: optuna.trial.Trial) -> float:
     ...
 ```
 
