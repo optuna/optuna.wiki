@@ -162,3 +162,31 @@ class Foo:
 
         """
 ```
+
+## Experiental Feature
+
+If you implemented an experimental feature (class, method, function, etc), please specify `@experimental` decorator to it.
+
+### Example
+
+```python
+from optuna._experimental import experimental
+
+# Function: https://github.com/optuna/optuna/blob/248892e2/optuna/integration/lightgbm_tuner/__init__.py
+@experimental("0.18.0")
+def train(*args: Any, **kwargs: Any) -> Any:
+    ...
+
+# Class: https://github.com/optuna/optuna/blob/8d9576d7/optuna/pruners/hyperband.py
+@experimental("1.1.0")
+class HyperbandPruner(BasePruner):
+    ...
+
+# Method: https://github.com/optuna/optuna/blob/6e31e242/optuna/progress_bar.py
+class _ProgressBar(object):
+    ...
+
+    @experimental('1.2.0', name='Progress bar')
+    def _init_valid(self) -> None:
+        ...
+```
