@@ -165,7 +165,7 @@ class Foo:
 
 ## Experiental Feature
 
-If you implemented an experimental feature (class, method, function, etc), please specify `@experimental` decorator to it.
+If you implemented an experimental feature (class, method or function), please specify `@experimental` decorator to it.
 
 ### Example
 
