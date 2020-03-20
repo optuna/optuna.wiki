@@ -104,6 +104,133 @@ def TestFoo(unittest.Testcase):
 
 Similarly, prefer `pytest.raises` for testing expected errors.
 
+## Docstrings
+
+Basically, we follow [Example Google Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html).
+
+### Note: Main differences from [Example Google Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
+
+- Add `Example:` sections.
+- ``Args`` and ``Attributes`` sections always starts with a new line.
+- No inline docstrings.
+- `__init__` method must be documented in `__init__` method itself, not in the class level docstrings.
+- Use sphinx-style links to Python objects.
+
+### Example
+
+```
+def example_function(param1: int, param2: str) -> bool:
+    """An example of function docstrings.
+    
+    Example:
+        Using `testsetup` and `testcode`.
+
+        .. testsetup::
+            import numpy as np
+                
+        .. testcode::
+            x = np.zeros(10)
+
+    Args:
+        param1:
+            The first parameter.
+        param2:
+            The second parameter.
+
+    Returns:
+        The return value. :obj:`True` for success, :obj:`False` otherwise.
+
+    """
+    return True
+```
+
+```
+class ExampleClass(object):
+    """The summary line for a class docstring should fit on one line.
+
+    If the class has public attributes, they may be documented here
+    in an ``Attributes`` section and follow the same formatting as a
+    function's ``Args`` section.
+
+    Properties created with the ``@property`` decorator should be documented
+    in the property's getter method.
+
+    Attributes:
+        attr1:
+            Description of `attr1`.
+        attr2:
+            Description of `attr2`.
+
+    """
+
+    def __init__(self, param1: str, param2: Optional[int] = 0):
+        """Example of docstring on the __init__ method.
+
+        `__init__` method must be documented in `__init__` method itself,
+        not the class level docstring.
+
+        Note:
+            Do not include the `self` parameter in the ``Args`` section.
+
+        Args:
+            param1:
+                Description of `param1`.
+            param2:
+                Description of `param2`. Multiple
+                lines are supported.
+
+        """
+        self.attr1 = param1
+        self.attr2 = param2
+
+
+    @property
+    def readonly_property(self) -> str:
+        """Properties should be documented in their getter method."""
+        return 'readonly_property'
+
+    @property
+    def readwrite_property(self) -> List[str]:
+        """Properties with both a getter and setter
+        should only be documented in their getter method.
+
+        If the setter method contains notable behavior, it should be
+        mentioned here.
+        """
+        return ['readwrite_property']
+
+    @readwrite_property.setter
+    def readwrite_property(self, value: int) -> int:
+        value
+
+    def example_method(self, param1: str, param2: int) -> bool:
+        """Class methods are similar to regular functions.
+
+        Example:
+            Using `testsetup` and `testcode`.
+
+            .. testsetup::
+                import numpy as np
+                
+            .. testcode::
+                x = np.zeros(10)
+
+        Note:
+            Do not include the `self` parameter in the ``Args`` section.
+
+        Args:
+            param1:
+                The first parameter.
+            param2:
+                The second parameter.
+
+        Returns:
+            :obj:`True` if successful, :obj:`False` otherwise.
+
+        """
+        return True
+```
+
 ## Write `versionadded` directive to the doc of new features
 
 Please refer to [the Sphinx document](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-versionadded) for the detail of the directive.
