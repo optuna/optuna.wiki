@@ -118,7 +118,7 @@ Basically, we follow [Example Google Style Python Docstrings](https://sphinxcont
 
 ### Example
 
-```
+```python
 def example_function(param1: int, param2: str) -> bool:
     """An example of function docstrings.
     
@@ -144,7 +144,7 @@ def example_function(param1: int, param2: str) -> bool:
     return True
 ```
 
-```
+```python
 class ExampleClass(object):
     """The summary line for a class docstring should fit on one line.
 
