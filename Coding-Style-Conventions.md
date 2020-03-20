@@ -3,7 +3,7 @@
 - We follow the coding style defined by [PEP 8](https://www.python.org/dev/peps/pep-0008/).
   - As an exception, we extend the maximum line length to 99 characters.
 - We have some additional, project-specific conventions.
-  - Please refer to "Optuna Specific Conventions" section for the details.
+  - Please refer to the "Optuna Specific Conventions" section for the details.
 - We use type hints that are compatibility with Python 3.5:
   - [PEP484](https://www.python.org/dev/peps/pep-0484/)  
   - [Syntax cheat sheet](http://mypy.readthedocs.io/en/latest/cheat_sheet.html)
@@ -18,7 +18,7 @@
 # Bad example
 ```
 
-## Don't use type hint in examples.
+## Don't use type hints in examples.
 
 For simplicity.
 
@@ -111,7 +111,7 @@ Basically, we follow [Example Google Style Python Docstrings](https://sphinxcont
 ### Note: Main differences from [Example Google Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
 
 - Add `Example:` sections.
-- ``Args`` and ``Attributes`` sections always starts with a new line.
+- ``Args`` and ``Attributes`` sections always start with a new line.
 - No inline docstrings.
 - `__init__` method must be documented in `__init__` method itself, not in the class level docstrings.
 - Use sphinx-style links to Python objects.
@@ -259,7 +259,7 @@ class Foo:
         """
 ```
 
-## Experiental Feature
+## Experimental Feature
 
 If you implemented an experimental feature (class, method or function), please specify `@experimental` decorator to it.
 
