@@ -79,6 +79,14 @@ class _PrivateClass:  # This class is supposed to be accessed only within the sa
 
     def _private_method(self):
         pass
+
+
+def _package_private_function():  # This function is supposed to be accessed only within the same library.
+    pass
+
+
+def _private_function():  # This function is supposed to be accessed only within the same module.
+    pass
 ```
 
 ## Testing
