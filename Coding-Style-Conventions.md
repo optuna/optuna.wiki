@@ -218,6 +218,7 @@ class ExampleClass(object):
 
         Note:
             Do not include the `self` parameter in the ``Args`` section.
+            (Instead of ``Note:``, you can use ``.. note::``.)
 
         Args:
             param1:
