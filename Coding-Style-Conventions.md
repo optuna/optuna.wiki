@@ -288,3 +288,12 @@ class _ProgressBar(object):
     def _init_valid(self) -> None:
         ...
 ```
+
+## Logging HOWTO
+
+Basically, we follow the [Python official document](https://docs.python.org/3/howto/logging.html).
+This section describes what needs special attention.
+
+When we issue a warning regarding a particular runtime event, we use the following rule.
+- If the issue is avoidable and the client application should be modified to eliminate the warning, please use `warnings.warn()`.
+- If there is nothing the client application can do about the situation, but the event should still be noted, please use `optuna.logging.Logger.warnings()`
