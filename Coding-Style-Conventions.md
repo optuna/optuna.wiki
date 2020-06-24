@@ -297,3 +297,46 @@ This section describes what needs special attention.
 When we issue a warning regarding a particular runtime event, we use the following rule.
 - If the issue is avoidable and the client application should be modified to eliminate the warning, please use `warnings.warn()`.
 - If there is nothing the client application can do about the situation, but the event should still be noted, please use `optuna.logging.Logger.warnings()`
+
+### Example
+
+```python
+import warnings
+
+from optuna import logging
+
+# Deprecate a feature which we cannot use the deprecation decorator, then use `warnings.warn()`
+# https://github.com/optuna/optuna/blob/4d6e1c7e5f163744136dd1b67593d03cb977bc0f/optuna/cli.py
+class _StudyOptimize(_BaseCommand):
+    ...
+    def take_action(self, parsed_args):
+        # type: (Namespace) -> int
+
+        message = (
+            "The use of the `study optimize` command is deprecated. Please execute your Python "
+            "script directly instead."
+        )
+        warnings.warn(message, DeprecationWarning)
+        ...
+
+# Warn the exceptional sampler is used for the `CmaEsSampler` due to out of bounds, then use `optuna.logging.Logger.warnings()`.
+# https://github.com/optuna/optuna/blob/4d6e1c7e5f163744136dd1b67593d03cb977bc0f/optuna/samplers/_cmaes.py
+_logger = logging.get_logger(__name__)
+
+
+class CmaEsSampler(BaseSampler):
+    ...
+     def _log_independent_sampling(self, trial: FrozenTrial, param_name: str) -> None:
+
+        self._logger.warning(
+            "The parameter '{}' in trial#{} is sampled independently "
+            "by using `{}` instead of `CmaEsSampler` "
+            "(optimization performance may be degraded). "
+            "You can suppress this warning by setting `warn_independent_sampling` "
+            "to `False` in the constructor of `CmaEsSampler`, "
+            "if this independent sampling is intended behavior.".format(
+                param_name, trial.number, self._independent_sampler.__class__.__name__
+            )
+        )
+    ...
+```
