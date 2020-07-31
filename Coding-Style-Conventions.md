@@ -1,3 +1,26 @@
+**Table of Contents**
+
+- [General Rules](#general-rules)
+- [Optuna Specific Conventions](#optuna-specific-conventions)
+  * [Block and inline comments are supposed to be sentence(s).](#block-and-inline-comments-are-supposed-to-be-sentence-s-)
+  * [Don't use type hints in examples.](#don-t-use-type-hints-in-examples)
+    + [Good Example](#good-example)
+    + [Bad example](#bad-example)
+  * [Add `_` prefix to the names of private methods, functions, fields, and classes.](#add-----prefix-to-the-names-of-private-methods--functions--fields--and-classes)
+    + [Example](#example)
+  * [Testing](#testing)
+    + [Good Example](#good-example-1)
+    + [Bad example](#bad-example-1)
+  * [Docstrings](#docstrings)
+    + [Note: Main differences from Example Google Style Python Docstrings](#note--main-differences-from--example-google-style-python-docstrings--https---sphinxcontrib-napoleonreadthedocsio-en-latest-example-googlehtml-)
+    + [Example](#example-1)
+  * [Write `versionadded` directive to the doc of new features](#write--versionadded--directive-to-the-doc-of-new-features)
+    + [Example](#example-2)
+  * [Experimental Feature](#experimental-feature)
+    + [Example](#example-3)
+  * [Logging HOWTO](#logging-howto)
+    + [Example](#example-4)
+
 # General Rules
 
 - We follow the coding style defined by [PEP 8](https://www.python.org/dev/peps/pep-0008/).
