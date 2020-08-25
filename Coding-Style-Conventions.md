@@ -211,7 +211,7 @@ class ExampleClass(object):
     @property
     def readonly_property(self) -> str:
         """Properties should be documented in their getter method."""
-        return 'readonly_property'
+        return "readonly_property"
 
     @property
     def readwrite_property(self) -> List[str]:
@@ -221,7 +221,7 @@ class ExampleClass(object):
         If the setter method contains notable behavior, it should be
         mentioned here.
         """
-        return ['readwrite_property']
+        return ["readwrite_property"]
 
     @readwrite_property.setter
     def readwrite_property(self, value: int) -> int:
@@ -307,7 +307,7 @@ class HyperbandPruner(BasePruner):
 class _ProgressBar(object):
     ...
 
-    @experimental('1.2.0', name='Progress bar')
+    @experimental("1.2.0", name="Progress bar")
     def _init_valid(self) -> None:
         ...
 ```
