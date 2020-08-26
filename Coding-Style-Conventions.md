@@ -288,12 +288,12 @@ class Foo:
 
 If you implemented an experimental feature (class, method or function), please specify `@experimental` decorator to it.
 
-Features that should be "experimental" are as follows:
+Features that we consider as "experimental" include:
 - Features that can be implemented in various designs & We don't know which design is the best or better.  
 For example, [`HyperbandPruner`](https://github.com/optuna/optuna/blob/master/optuna/pruners/_hyperband.py) was first implemented in [pr#809](https://github.com/optuna/optuna/pull/809) but got improved with the changes in a handful of pull requests such as [pr#1171](https://github.com/optuna/optuna/pull/1171) and [pr#1188](https://github.com/optuna/optuna/pull/1188).
-- Algorithms that don't work well for some objective functions. Those algorithms are provided mainly for dogfooding.
+- Algorithms that may or may not be stable for some objective functions, i.e., basically works well
 
-Features that we don't consider as "experimental" as follows:
+Features that we don't consider as "experimental" include:
 - Features whose interface could change in the future due to the change of their dependencies.  
 More specifically, integration modules such as [`PyTorchLightningPruningCallback`](https://github.com/optuna/optuna/blob/master/optuna/integration/pytorch_lightning.py) are not "experimental" in Optuna.
 
