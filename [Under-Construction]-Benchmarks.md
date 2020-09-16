@@ -1,0 +1,27 @@
+Here we show a few, not exclusive benchmarks of Optuna hyperparameter optimization. We expect this to help you understand which combination of sampling algorithms and pruning algorithms best suits your problem.
+
+We use **[sile/kurobako](https://github.com/sile/kurobako)** (kurobako means "black box" in Japanese).
+
+## Benchmark
+
+### 1. [`optuna.samplers.RandomSampler`](https://optuna.readthedocs.io/en/latest/reference/generated/optuna.samplers.RandomSampler.html#optuna.samplers.RandomSampler)
+
+![hpo-bench-naval-77d6558d0ea51787e1ad60be3e50c393a3e370ad812d5e1fdb2f5ca5c69a644d](https://user-images.githubusercontent.com/16191443/93298458-359eb900-f82e-11ea-9b54-cc2e2f7fa621.png)
+![hpo-bench-parkinson-b25702872d95f2a0d9b2d38f9f90e5950cdc0efa2da7c2954294ee7b23efc278](https://user-images.githubusercontent.com/16191443/93298467-36cfe600-f82e-11ea-8ce5-ec74cdf7d169.png)
+![hpo-bench-protein-bba52364e4b4ec03003330070d0755e637eabb669ee5864ed4eec521bee215c6](https://user-images.githubusercontent.com/16191443/93298473-37687c80-f82e-11ea-9890-88e2318d77c9.png)
+![hpo-bench-slice-88a2191f9b676e7878d93c8905ffde539488937a81829a0297ff7ef833fa76ae](https://user-images.githubusercontent.com/16191443/93298477-38011300-f82e-11ea-9e85-c12f6b79c0ab.png)
+![nasbench-a-9c7ea8bffeac222495d24726b4db8f790031db67987031175788d150893e53bb](https://user-images.githubusercontent.com/16191443/93298480-39324000-f82e-11ea-9ff1-0f54fd17dc3c.png)
+
+
+### 2. [`optuna.samplers.TPESampler`](https://optuna.readthedocs.io/en/latest/reference/generated/optuna.samplers.TPESampler.html)
+
+![hpo-bench-naval-77d6558d0ea51787e1ad60be3e50c393a3e370ad812d5e1fdb2f5ca5c69a644d](https://user-images.githubusercontent.com/16191443/93296607-86141780-f82a-11ea-946a-c8310a665dbf.png)
+![hpo-bench-parkinson-b25702872d95f2a0d9b2d38f9f90e5950cdc0efa2da7c2954294ee7b23efc278](https://user-images.githubusercontent.com/16191443/93296608-87454480-f82a-11ea-851e-de0ddb4e5c00.png)
+![hpo-bench-protein-bba52364e4b4ec03003330070d0755e637eabb669ee5864ed4eec521bee215c6](https://user-images.githubusercontent.com/16191443/93296610-87dddb00-f82a-11ea-9ba0-d0c4e2b9b8e3.png)
+![hpo-bench-slice-88a2191f9b676e7878d93c8905ffde539488937a81829a0297ff7ef833fa76ae](https://user-images.githubusercontent.com/16191443/93296611-88767180-f82a-11ea-981d-2336da138956.png)
+![nasbench-a-9c7ea8bffeac222495d24726b4db8f790031db67987031175788d150893e53bb](https://user-images.githubusercontent.com/16191443/93296614-89a79e80-f82a-11ea-9ac5-91d4280eec1a.png)
+
+
+### 3. [`optuna.samplers.CmaEsSampler`](https://optuna.readthedocs.io/en/latest/reference/generated/optuna.samplers.CmaEsSampler.html)
+
+Under construction 🚧 
