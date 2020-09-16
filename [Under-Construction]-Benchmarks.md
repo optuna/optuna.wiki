@@ -1,6 +1,7 @@
 Here we show a few, not exclusive benchmarks of Optuna hyperparameter optimization. We expect this to help you understand which combination of sampling algorithms and pruning algorithms best suits your problem.
 
 We use **[sile/kurobako](https://github.com/sile/kurobako)** (kurobako means "black box" in Japanese).
+Those who are familiar with Japanese, we would highly recommend https://search.ieice.org/bin/pdf_link.php?category=D&lang=J&year=2020&fname=j103-d_9_615&abst= as a guideline.
 
 ## Benchmark
 
@@ -24,4 +25,4 @@ We use **[sile/kurobako](https://github.com/sile/kurobako)** (kurobako means "bl
 
 ### 3. [`optuna.samplers.CmaEsSampler`](https://optuna.readthedocs.io/en/latest/reference/generated/optuna.samplers.CmaEsSampler.html)
 
-Under construction 🚧 
+// TODO
