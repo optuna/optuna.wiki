@@ -16,7 +16,7 @@ As in [CONTRIBUTING.md](CONTRIBUTING.md), contribution to Optuna includes not on
 ## Checklist for Docs Review
 
 - links are working?
-- directives like `:ref:` and `:mod:` are not rendered?
+- directives like `:ref:` and `:mod:` are correctly handled by Sphinx?
 
 So, from our experience, some specific pages we want you to check are
 - https://optuna.readthedocs.io/en/latest/reference/visualization.html: `visualization` in the beginning of "Note" block works correctly?
