@@ -27,4 +27,4 @@ So, from our experience, some specific pages we want you to check are
 
 Since the merge of [optuna/optuna#1400](https://github.com/optuna/optuna/pull/1400),
 references of `:mod:` has not worked as we expect but the CI has not detected this problem.
-The cause was that we did not have the appropriate workflow for docs review.
+The cause was that we did not have the appropriate workflow for docs review and CI was not critical enough.
