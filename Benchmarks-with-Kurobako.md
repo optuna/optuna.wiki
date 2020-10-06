@@ -115,11 +115,11 @@ cat "${OUTPUT_DIR}"/results/${name}/result_${name}.json | "${K_PATH}"kurobako re
 - Optuna: v2.0.0
 - kurobako: v0.1.14
 
-![hpo-bench-naval-77d6558d0ea51787e1ad60be3e50c393a3e370ad812d5e1fdb2f5ca5c69a644d](https://user-images.githubusercontent.com/16191443/93298458-359eb900-f82e-11ea-9b54-cc2e2f7fa621.png)
-![hpo-bench-parkinson-b25702872d95f2a0d9b2d38f9f90e5950cdc0efa2da7c2954294ee7b23efc278](https://user-images.githubusercontent.com/16191443/93298467-36cfe600-f82e-11ea-8ce5-ec74cdf7d169.png)
-![hpo-bench-protein-bba52364e4b4ec03003330070d0755e637eabb669ee5864ed4eec521bee215c6](https://user-images.githubusercontent.com/16191443/93298473-37687c80-f82e-11ea-9890-88e2318d77c9.png)
-![hpo-bench-slice-88a2191f9b676e7878d93c8905ffde539488937a81829a0297ff7ef833fa76ae](https://user-images.githubusercontent.com/16191443/93298477-38011300-f82e-11ea-9e85-c12f6b79c0ab.png)
-![nasbench-a-9c7ea8bffeac222495d24726b4db8f790031db67987031175788d150893e53bb](https://user-images.githubusercontent.com/16191443/93298480-39324000-f82e-11ea-9ff1-0f54fd17dc3c.png)
+![hpo-bench-naval-77d6558d0ea51787e1ad60be3e50c393a3e370ad812d5e1fdb2f5ca5c69a644dr](https://user-images.githubusercontent.com/38826298/95180590-268fa300-07fd-11eb-91b3-cfe57aa799f4.png)
+![hpo-bench-parkinson-b25702872d95f2a0d9b2d38f9f90e5950cdc0efa2da7c2954294ee7b23efc278r](https://user-images.githubusercontent.com/38826298/95180594-28596680-07fd-11eb-9bd6-5fdf47deb6ff.png)
+![hpo-bench-protein-bba52364e4b4ec03003330070d0755e637eabb669ee5864ed4eec521bee215c6r](https://user-images.githubusercontent.com/38826298/95180597-28f1fd00-07fd-11eb-895b-2e8efd75c432.png)
+![hpo-bench-slice-88a2191f9b676e7878d93c8905ffde539488937a81829a0297ff7ef833fa76aer](https://user-images.githubusercontent.com/38826298/95180599-298a9380-07fd-11eb-8271-a4d67212bcd9.png)
+![nasbench-a-9c7ea8bffeac222495d24726b4db8f790031db67987031175788d150893e53bbr](https://user-images.githubusercontent.com/38826298/95180602-2a232a00-07fd-11eb-9050-0c052f90212e.png)
 
 
 ### 2. [`optuna.samplers.TPESampler`](https://optuna.readthedocs.io/en/latest/reference/generated/optuna.samplers.TPESampler.html)
@@ -139,11 +139,18 @@ cat "${OUTPUT_DIR}"/results/${name}/result_${name}.json | "${K_PATH}"kurobako re
 - Optuna: v2.1.0
 - kurobako: v0.2.6
 
-**Note**: `consider_pruned_trials=True`
-
+**Note**: In the following result, we set `consider_pruned_trials=True`.
 
 ![hpo-bench-naval-ddecd9410805f2a70a5be7c2d5627c3b8b7af26160dbad87f5197a6a11d5f1b3](https://user-images.githubusercontent.com/16191443/94638841-cd63d300-0315-11eb-9391-2a8a4d61c8be.png)
 ![hpo-bench-parkinson-c54587a492ee2045a50b6b9c5db265781435c0610625a77256bad107e726d964](https://user-images.githubusercontent.com/16191443/94638842-cdfc6980-0315-11eb-9c1a-8be442f4ed62.png)
 ![hpo-bench-protein-71dc1cce554890df75bc2b292694102521136a26a8afd6107e56672a1f9c9e54](https://user-images.githubusercontent.com/16191443/94638846-ce950000-0315-11eb-8cf5-2fcce1822544.png)
 ![hpo-bench-slice-c4296ca79fed7b86790575cb9c5b2dab8426fd1c9b028ea209def49e73d5cb70](https://user-images.githubusercontent.com/16191443/94638848-cf2d9680-0315-11eb-8e24-b4cabf43c8e5.png)
 ![nasbench-a-f7734d47490690221086445e6217606ba300517d8fedeca9b94637ca6f49a6e9](https://user-images.githubusercontent.com/16191443/94638839-cc32a600-0315-11eb-86d0-28ec7124cc67.png)
+
+**Note**: In the following result, we set `consider_pruned_trials=False`.
+
+![hpo-bench-naval-ddecd9410805f2a70a5be7c2d5627c3b8b7af26160dbad87f5197a6a11d5f1b3](https://user-images.githubusercontent.com/38826298/95180866-7ff7d200-07fd-11eb-8159-f039d5a04d03.png)
+![hpo-bench-parkinson-c54587a492ee2045a50b6b9c5db265781435c0610625a77256bad107e726d964](https://user-images.githubusercontent.com/38826298/95180873-81c19580-07fd-11eb-837e-2db07cde7f93.png)
+![hpo-bench-protein-71dc1cce554890df75bc2b292694102521136a26a8afd6107e56672a1f9c9e54](https://user-images.githubusercontent.com/38826298/95180877-82f2c280-07fd-11eb-9306-9c77c3070c8c.png)
+![hpo-bench-slice-c4296ca79fed7b86790575cb9c5b2dab8426fd1c9b028ea209def49e73d5cb70](https://user-images.githubusercontent.com/38826298/95180880-838b5900-07fd-11eb-81db-a33377a74bad.png)
+![nasbench-a-f7734d47490690221086445e6217606ba300517d8fedeca9b94637ca6f49a6e9](https://user-images.githubusercontent.com/38826298/95180882-8423ef80-07fd-11eb-8e2d-6b9a238ffa6f.png)
