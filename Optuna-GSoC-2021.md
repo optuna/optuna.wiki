@@ -54,9 +54,9 @@ Samplers are one of the core functionalities of Optuna and implementing new ones
 
 There are several areas in the standard operation of Optuna as a open source project that could be improved. For example:
 
-* Make an automated check to see when the pypi version for the Optuna dependencies are updated. When updated, install the new version as an example, and run an integration test. If that is successful, create a PR for to update that new version in future Optuna tests.
 * Add performance checks into the Continuous Integration (CI) scripts using [kurobako](https://github.com/sile/kurobako) to make sure new code doesn't slow down Optuna
 * `pip` specifications are going to be [changed](https://pip.pypa.io/en/latest/user_guide/#changes-to-the-pip-dependency-resolver-in-20-3-2020) from giving warnings about version inconsistencies to causing errors, which could impact Optuna in many places. Review the packages Optuna relies on to remove version inconsistency problems.
+* Make an automated check to see when the pypi version for the Optuna dependencies are updated. When updated, install the new version as an example, and run an integration test. If that is successful, create a PR for to update that new version in future Optuna tests.
 
 ## Mentors
 
