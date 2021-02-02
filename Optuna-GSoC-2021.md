@@ -14,9 +14,9 @@ To contact us, please email us at optuna@preferred.jp
 
 [A Sampling of Samplers](#a-sampling-of-samplers)
 
-[Add Integration Modules for Other Open Source Projects](#integration-modules-for-other-open-sources-projects)
+[Web Dashboard](#web-dashboard)
 
-[Implement a GP-BO-based sampler for Optuna](#implement-a-gp-bo-based-sampler-for-optuna)
+[Enhance the Optuna Operations](#enhance-the-optuna-operations)
 
 # A Sampling of Samplers
 
@@ -49,8 +49,36 @@ Start with the Optuna random sampler to see how the samplers work, followed by s
 
 Samplers are one of the core functionalities of Optuna and implementing new ones will expand the coverage of Optuna and give you a chance to learn how to implement a new algorithm for searching the hyperparameter space. Learn to implement new functions in a large open-source project. Build relationships with coders in a top tier startup in Japan.
 
+## Web Dashboard
 
-# Enhance the Optuna operations
+There is a lot of room for improvement in [optuna-dashboard](https://github.com/optuna/optuna-dashboard).
+
+* Hyperparameter importance support.
+* Multi-objective optimization support.
+* More visualization support ([plot_contour](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_contour.py), [plot_edf](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_edf.py), and [plot_slice](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_slice.py)).
+
+### Mentors
+
+@c-bata 
+
+### Difficulty and Requirements
+
+Medium
+
+You need to know:
+
+* Web API development with Python and Bottle framework
+* Modern JavaScript (TypeScript, React.js, React-router, Recoil)
+
+### First steps
+
+Look at the [Optuna's visualization modules](https://optuna.readthedocs.io/en/stable/reference/visualization/index.html), and port it to TypeScript.
+
+### Why this is cool
+
+Realtime Web Dashboard helps users to understand an optimization progress and the relationships between hyper-parameters with a slight effort.
+
+# Enhance the Optuna Operations
 
 There are several areas in the standard operation of Optuna as a open source project that could be improved. For example:
 
