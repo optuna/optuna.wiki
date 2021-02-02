@@ -49,7 +49,7 @@ Start with the Optuna random sampler to see how the samplers work, followed by s
 
 Samplers are one of the core functionalities of Optuna and implementing new ones will expand the coverage of Optuna and give you a chance to learn how to implement a new algorithm for searching the hyperparameter space. Learn to implement new functions in a large open-source project. Build relationships with coders in a top tier startup in Japan.
 
-## Web Dashboard
+# Web Dashboard
 
 There is a lot of room for improvement in [optuna-dashboard](https://github.com/optuna/optuna-dashboard).
 
