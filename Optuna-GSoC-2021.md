@@ -12,7 +12,7 @@ To contact us, please email us at optuna@preferred.jp
 
 ## Projects
 
-[Create Optuna Documentation and Technical Writing](#create-optuna-documentation-and-technical-writing)
+[A Sampling of Samplers](#a-sampling-of-samplers)
 
 [Add Integration Modules for Other Open Source Projects](#integration-modules-for-other-open-sources-projects)
 
