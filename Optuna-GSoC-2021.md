@@ -53,9 +53,9 @@ Samplers are one of the core functionalities of Optuna and implementing new ones
 
 There is a lot of room for improvement in [optuna-dashboard](https://github.com/optuna/optuna-dashboard).
 
-* Hyperparameter importance support.
-* Multi-objective optimization support.
-* More visualization support ([plot_contour](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_contour.py), [plot_edf](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_edf.py), and [plot_slice](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_slice.py)).
+* Add Hyperparameter importance support for direct visualization of which hyperparameters are driving the results
+* Add Multi-objective optimization support to keep the dashboard up to date with the latest Optuna abilities
+* Increase visualization support ([plot_contour](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_contour.py), [plot_edf](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_edf.py), and [plot_slice](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_slice.py)).
 
 ### Mentors
 
@@ -72,11 +72,11 @@ You need to know:
 
 ### First steps
 
-Look at the [Optuna's visualization modules](https://optuna.readthedocs.io/en/stable/reference/visualization/index.html), and port it to TypeScript.
+Look at the [Optuna's visualization modules](https://optuna.readthedocs.io/en/stable/reference/visualization/index.html) and port them to TypeScript. Review the Optuna features you want to implement in the dashboard.
 
 ### Why this is cool
 
-Realtime Web Dashboard helps users to understand an optimization progress and the relationships between hyper-parameters with a slight effort.
+Realtime Web Dashboard helps users to understand an optimization progress and the relationships between hyper-parameters with a slight effort. Implementing web features is an important skill that can transfer to many other projects. Build relationships with coders in a top tier startup in Japan.
 
 # Enhance the Optuna Operations
 
