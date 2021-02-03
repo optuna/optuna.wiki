@@ -6,7 +6,7 @@ Optuna is participating in [GSoC 2021 as a member of NumFOCUS](https://github.co
 
 ## Getting Started
 
-For coding on Optuna, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. If you're interested in applying, we recommend you take a look at the [Optuna github repository](https://github.com/optuna/optuna) and try your hand at some of the `[Contribution Welcome](https://github.com/optuna/optuna/issues?q=is%3Aopen+is%3Aissue+label%3Acontribution-welcome)` labelled issues. We will evaluate applications largely based on your contributions to Optuna and other open source projects.
+For coding on Optuna, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. If you're interested in applying, we recommend you take a look at the [Optuna github repository](https://github.com/optuna/optuna) and try your hand at some of the [Contribution Welcome](https://github.com/optuna/optuna/issues?q=is%3Aopen+is%3Aissue+label%3Acontribution-welcome) labelled issues. We will evaluate applications largely based on your contributions to Optuna and other open source projects.
 
 To contact us, please email us at optuna@preferred.jp
 
