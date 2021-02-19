@@ -12,42 +12,9 @@ To contact us, please email us at optuna@preferred.jp
 
 ## Projects
 
-[A Sampling of Samplers](#a-sampling-of-samplers)
-
 [Web Dashboard](#web-dashboard)
 
 [Enhance the Optuna Operations](#enhance-the-optuna-operations)
-
-# A Sampling of Samplers
-
-Samplers are the algorithms Optuna uses to guess where it can find good hyperparameters within the possible ranges. We currently have samplers for TPE, CMA-ES, and others, and think there are others that would be useful. Some ideas are:
-* [Sobol](https://en.wikipedia.org/wiki/Sobol_sequence) Sampler to provide more evenly distributed sampling
-* [Latin Hypercube Sampler](https://en.wikipedia.org/wiki/Latin_hypercube_sampling) (LHS) to cover the space without duplicating the same hyperparameters
-* Normal Sampler to sample according to a [normal distribution](https://en.wikipedia.org/wiki/Normal_distribution)
-* [Stepwise Sampler](https://github.com/optuna/optuna/pull/1997) to allow sampling by stages
-* Merge the [TPE single sampler](https://github.com/optuna/optuna/blob/master/optuna/samplers/_tpe/sampler.py) with the [TPE multi-objective sampler](https://github.com/optuna/optuna/blob/master/optuna/samplers/_tpe/multi_objective_sampler.py)
-
-## Mentors
-
-@Crissman
-
-## Difficulty and Requirements
-
-**Medium**
-
-You need know:
-
-* Python
-* Hyperparameter optimization basics
-* Statistical methods
-
-## First Steps
-
-Start with the Optuna random sampler to see how the samplers work, followed by some of the standard samplers, like TPE and CMA-ES. Then read over the proposed samplers above or think of different samplers you think would benefit Optuna.
-
-## Why this is cool
-
-Samplers are one of the core functionalities of Optuna and implementing new ones will expand the coverage of Optuna and give you a chance to learn how to implement a new algorithm for searching the hyperparameter space. Learn to implement new functions in a large open-source project. Build relationships with coders in a top tier startup in Japan.
 
 # Web Dashboard
 
