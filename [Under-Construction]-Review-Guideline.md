@@ -19,7 +19,7 @@ As in [CONTRIBUTING.md](CONTRIBUTING.md), contribution to Optuna includes not on
 - directives like `:ref:` and `:mod:` are correctly handled by Sphinx?
 
 So, from our experience, some specific pages we want you to check are
-- https://optuna.readthedocs.io/en/latest/reference/visualization.html: `visualization` in the beginning of "Note" block works correctly?
+- https://optuna.readthedocs.io/en/latest/reference/visualization/index.html: `visualization` in the beginning of "Note" block works correctly?
 - https://optuna.readthedocs.io/en/latest/tutorial/007_pruning.html#integration-modules-for-pruning: `integration`, the last word of the second sentence works correctly?
 - https://optuna.readthedocs.io/en/latest/tutorial/index.html: No image is "BROKEN"?
 
