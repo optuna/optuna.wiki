@@ -18,11 +18,11 @@ To contact us, please email us at optuna@preferred.jp
 
 # Web Dashboard
 
-There is a lot of room for improvement in [optuna-dashboard](https://github.com/optuna/optuna-dashboard).
+There is a lot of room for improvements in terms of UI or testing.
 
-* Add Hyperparameter importance support for direct visualization of which hyperparameters are driving the results
-* Add Multi-objective optimization support to keep the dashboard up to date with the latest Optuna abilities
-* Increase visualization support ([plot_contour](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_contour.py), [plot_edf](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_edf.py), and [plot_slice](https://github.com/optuna/optuna/blob/v2.4.0/optuna/visualization/_slice.py)).
+* Increase multi-objective study support to keep the dashboard up to date with the latest Optuna abilities
+* Add unit tests or integration tests (with puppeteer/headless chrome) for the React.js application
+* Find graph layout issues and fix them (e.g. pass long hyperparameter names like 20 or more characters))
 
 ### Mentors
 
@@ -39,7 +39,7 @@ You need to know:
 
 ### First steps
 
-Look at the [Optuna's visualization modules](https://optuna.readthedocs.io/en/stable/reference/visualization/index.html) and port them to TypeScript. Review the Optuna features you want to implement in the dashboard.
+Check `contribution-welcome` GitHub issues after reading [the source code of React.js application](https://github.com/optuna/optuna-dashboard/tree/main/optuna_dashboard/static).
 
 ### Why this is cool
 
