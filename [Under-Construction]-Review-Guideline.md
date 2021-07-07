@@ -5,7 +5,7 @@ We think much of having Optuna being open as possible.
 By "being open", we mean that this project absorbes various kind of opinions as possible.
 Therefore, of course, your contribution is what we cherish the most.
 
-As in [CONTRIBUTING.md](CONTRIBUTING.md), contribution to Optuna includes not only sending pull requests, but also
+As in [CONTRIBUTING.md](https://github.com/optuna/optuna/blob/master/CONTRIBUTING.md), contribution to Optuna includes not only sending pull requests, but also
 - just using Optuna
 - filing feature request issues
 - reporting bugs
