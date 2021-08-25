@@ -20,6 +20,9 @@
     + [Example](#example-3)
   * [Logging HOWTO](#logging-howto)
     + [Example](#example-4)
+  * [Consistently use `suggest_float`](#consistently-use-suggest_float)
+    + [Good Example](#good-example-2)
+    + [Bad Example](#bad-example-2)
 
 # General Rules
 
@@ -370,5 +373,29 @@ class CmaEsSampler(BaseSampler):
                 param_name, trial.number, self._independent_sampler.__class__.__name__
             )
         )
+    ...
+```
+
+## Consistently use `suggest_float`
+
+In docstrings and test cases, we prefer `suggest_float` to `suggest_uniform`, `suggest_loguniform` and `suggest_discrete_uniform`. See [pr#2344](https://github.com/optuna/optuna/pull/2344).
+
+### Good example
+
+```python
+def objective(trial: Trial) -> float:
+    x = trial.suggest_float("x", 0, 1)
+    y = trial.suggest_float("y", 1e-7, 1e-2, log=True)
+    z = trial.suggest_float("z", 0, 10, step=0.5)
+    ...
+```
+
+### Bad example
+
+```python
+def objective(trial: Trial) -> float:
+    x = trial.suggest_uniform("x", 0, 1)
+    y = trial.suggest_loguniform("y", 1e-7, 1e-2)
+    z = trial.suggest_discrete_uniform("z", 0, 10, q=0.5)
     ...
 ```
