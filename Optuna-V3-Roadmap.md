@@ -1,3 +1,16 @@
+# Key Goals of Optuna V3
+- **Improve stability**
+    - Significantly reduce ambiguity in specification
+    - Determine whether experimental features should be approved for normal use
+- **Open up the development direction to the community**
+    - Discuss development issues via public roadmap and GitHub issues
+- **Deliver useful features and algorithms to all users**
+    - Improve the performance of the default selections
+    - Make the benefits of existing features/algorithms available to light users. (Target features/algorithms that users may be unaware of, e.g. multivariate TPE, constant-liar, etc.)
+
+
+# Body of Roadmap
+
 ## **Category**: Change Specifications
 
 ***
