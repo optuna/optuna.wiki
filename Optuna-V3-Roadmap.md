@@ -18,7 +18,7 @@
 
 **Reason**:
 
-Currently, `_CachedStorage` is implemented on the assumption that trials in the complete state will not be updated in the future. And, due to that restriction, trials in the complete state cannot be updated.
+Currently, the constraint that a trial in the complete state can never be updated avoids conflicts when multiple workers edit a trial at the same time, and `_CachedStorage` is implemented based on this agreement. Due to that restriction, trials in the complete state cannot be updated.
 
 Due to the above restriction, before putting a trial in the complete state, not completed `FrozenTrial`, state and values are specified separately as arguments of `after_trial` like optuna/study/study.py#L657. If possible, we want to get rid of state and values from the arguments, and pass only `FrozenTrial` to `after_trial`.
 
@@ -86,10 +86,9 @@ Currently, `BaseStorage` is private to users, and it is not expected that users 
 **Acceptance Criteria**:
 
 The storage API will be reorganized from the following viewpoints.
-- Reduce the number of methods that must be implemented.
-- Clarify the requirements that each method must satisfy.
-After that, considering the pros / cons of making `BaseStorage` public, and if the pros are stronger, make it public.
-
+- Check for unnecessary methods and remove if possible
+- Confirm if able to reduce the number of methods implemented in the child class, and reduce if possible. PR: # 2994
+- Make sure that the conventions that each method must meet are clear, and clarify if necessary.
 
 ***
 ### Name: Reintroduce the feature of n_jobs (multi-thread) [#2937](https://github.com/optuna/optuna/issues/2937)
@@ -170,7 +169,7 @@ Currently, the orders of arguments are different between `create_study` and `loa
 - Make PR(s) with appropriate messages to let users know about the change.
 
 ***
-### Name: Consider how to support multiprocess in-memory storage [#2950](https://github.com/optuna/optuna/issues/2950)
+### Name: Consider storage that can be easily used with multi-process [#2950](https://github.com/optuna/optuna/issues/2950)
 
 **Reason**:
 
@@ -180,6 +179,7 @@ In the current implementation, there is no option to run Optuna in multiprocess 
 
 We will select a solution from the follows:
 - We will not do anything for it.
+- ​​Check if the problem in SQLite (Issue: # 820) can be solved, and implement and provide it if possible.
 - Implemented and provided within the Optuna module, such as [[RFC] Multiprocess in-memory storage #2759.](https://github.com/optuna/optuna/pull/2759).
 - Implemented and provided using 3rd party module such as Dask like [Add Dask integration #2023](https://github.com/optuna/optuna/pull/2023).
 
