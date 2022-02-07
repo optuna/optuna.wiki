@@ -62,7 +62,7 @@ Preferred
 
 ## Mentors
 
-@HideakiImamura, @nzw0301, @himkt
+[@HideakiImamura](https://github.com/HideakiImamura), [@nzw0301](https://github.com/nzw0301), [@himkt](https://github.com/himkt)
 
 # Maintainable Performance Benchmark Tooling for Optimization Algorithms
 
@@ -99,7 +99,7 @@ Preferred
 
 ## Mentors
 
-@HideakiImamura, @hvy, @sile
+[@HideakiImamura](https://github.com/HideakiImamura), [@hvy](https://github.com/hvy), [@sile](https://github.com/sile)
 
 # Free topic
 
