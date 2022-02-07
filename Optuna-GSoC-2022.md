@@ -80,7 +80,7 @@ You get to work with multiple programming languages and contribute to enhancing 
 
 ## Difficulty and requirements
 
-Medium/High.
+Medium/High
 
 Minimum
 
