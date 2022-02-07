@@ -18,7 +18,7 @@ To contact us, please email us at optuna@preferred.jp
 
 [Maintainable Performance Benchmark Tooling for Optimization Algorithms](#maintainable-performance-benchmark-tooling-for-optimization-algorithms)
 
-[Other/Free topic](#other/free-topic)
+[Other/Free topic](#other-free-topic)
 
 # The Next Generation of Hyperparameter Optimization Software
 
