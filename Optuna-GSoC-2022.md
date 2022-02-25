@@ -39,9 +39,7 @@ You are also free to take whatever tasks you like according to your own interest
 
 You will work with the Optuna committers and contributors to develop key items to create the next major version of Optuna. The actual work requires advanced coding skills and communication skills to facilitate discussions. Also, each development item requires its own domain knowledge. For example, RDB, error handling, unit testing, and hyper-parameter optimization algorithms. It is of course welcome to have such knowledge beforehand, but it is also a great opportunity to acquire such knowledge through development.
 
-## Difficulty and requirements
-
-Medium/High
+## Requirements
 
 Minimum
 
@@ -54,13 +52,17 @@ Preferred
 - Knowledge of RDB (MySQL, PostgreSQL, SQLite), error handling and unit-testing
 - Knowledge/experience with Bayesian optimization, hyperparameter optimization and black-box optimization
 
+## Mentors
+
+[@HideakiImamura](https://github.com/HideakiImamura), [@nzw0301](https://github.com/nzw0301), [@himkt](https://github.com/himkt)
+
 ## Size of project
 
 175h
 
-## Mentors
+## Difficulty
 
-[@HideakiImamura](https://github.com/HideakiImamura), [@nzw0301](https://github.com/nzw0301), [@himkt](https://github.com/himkt)
+Medium/High
 
 # Project title: Maintainable Performance Benchmark Tooling for Optimization Algorithms
 
@@ -78,9 +80,7 @@ You will make it easier to maintain Kurobako in the Optuna community. We suggest
 
 You get to work with multiple programming languages and contribute to enhancing the overall experience for many Optuna developers. Development operations are critical for the smooth running of large open source projects, and the skills you can learn in improving the operations of Optuna will be applicable to many other projects. Build relationships with coders in a top tier startup in Japan.
 
-## Difficulty and requirements
-
-Medium/High
+## Requirements
 
 Minimum
 
@@ -93,10 +93,14 @@ Preferred
 - Software development experience in teams
 - Knowledge/experience with Bayesian optimization, hyperparameter optimization and black-box optimization, and benchmarking of such techniques
 
+## Mentors
+
+[@HideakiImamura](https://github.com/HideakiImamura), [@hvy](https://github.com/hvy), [@sile](https://github.com/sile)
+
 ## Size of project
 
 175h
 
-## Mentors
+## Difficulty
 
-[@HideakiImamura](https://github.com/HideakiImamura), [@hvy](https://github.com/hvy), [@sile](https://github.com/sile)
+Medium/High
