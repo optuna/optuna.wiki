@@ -12,13 +12,13 @@ To contact us, please email us at optuna@preferred.jp
 
 ## Projects
 
-[The Next Generation of Hyperparameter Optimization Software](#the-next-generation-of-hyperparameter-optimization-software)
+[Project title: The Next Generation of Hyperparameter Optimization Software](#project-title-the-next-generation-of-hyperparameter-optimization-software)
 
-[Maintainable Performance Benchmark Tooling for Optimization Algorithms](#maintainable-performance-benchmark-tooling-for-optimization-algorithms)
+[Project title: Maintainable Performance Benchmark Tooling for Optimization Algorithms](#project-title-maintainable-performance-benchmark-tooling-for-optimization-algorithms)
 
-[Free topic](#free-topic)
+Feel free to come up with your own project that did not fall into any of the ones proposed above. We are keen to hear your ideas on how the Optuna ecosystem can be improved.
 
-# The Next Generation of Hyperparameter Optimization Software
+# Project title: The Next Generation of Hyperparameter Optimization Software
 
 ## Description
 
@@ -62,7 +62,7 @@ Preferred
 
 [@HideakiImamura](https://github.com/HideakiImamura), [@nzw0301](https://github.com/nzw0301), [@himkt](https://github.com/himkt)
 
-# Maintainable Performance Benchmark Tooling for Optimization Algorithms
+# Project title: Maintainable Performance Benchmark Tooling for Optimization Algorithms
 
 ## Description
 
@@ -98,7 +98,3 @@ Preferred
 ## Mentors
 
 [@HideakiImamura](https://github.com/HideakiImamura), [@hvy](https://github.com/hvy), [@sile](https://github.com/sile)
-
-# Free topic
-
-Feel free to come up with your own project that did not fall into any of the ones proposed above. We are keen to hear your ideas on how the Optuna ecosystem can be improved.
