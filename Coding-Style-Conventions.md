@@ -244,9 +244,13 @@ This section is optional and should be used carefully. It should be documented i
 
 ```python
 def some_function(x: float):
-   """
+   """...
+
+   ...
+
    Args:
-       x: positive real number
+       x:
+           Positive real number.
 
    """
 ```
@@ -255,12 +259,17 @@ def some_function(x: float):
 
 ```python
 def some_function(x: float):
-   """
+   """...
+
+   ...
+
    Args:
-       x: positive real number
+       x:
+           Positive real number.
 
    Raises:
-       :exc:`ValueError`: x is negative
+       :exc:`ValueError`:
+           ``x`` is negative.
 
    """
 ```
