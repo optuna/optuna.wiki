@@ -1,29 +1,3 @@
-**Table of Contents**
-
-- [General Rules](#general-rules)
-- [Optuna Specific Conventions](#optuna-specific-conventions)
-  * [Block and inline comments are supposed to be sentence(s).](#block-and-inline-comments-are-supposed-to-be-sentence-s-)
-  * [Don't use type hints in examples.](#don-t-use-type-hints-in-examples)
-    + [Good Example](#good-example)
-    + [Bad example](#bad-example)
-  * [Add `_` prefix to the names of private methods, functions, fields, and classes.](#add-----prefix-to-the-names-of-private-methods--functions--fields--and-classes)
-    + [Example](#example)
-  * [Testing](#testing)
-    + [Good Example](#good-example-1)
-    + [Bad example](#bad-example-1)
-  * [Docstrings](#docstrings)
-    + [Note: Main differences from Example Google Style Python Docstrings](#note--main-differences-from--example-google-style-python-docstrings--https---sphinxcontrib-napoleonreadthedocsio-en-latest-example-googlehtml-)
-    + [Example](#example-1)
-  * [Write `versionadded` directive to the doc of new features](#write--versionadded--directive-to-the-doc-of-new-features)
-    + [Example](#example-2)
-  * [Experimental Feature](#experimental-feature)
-    + [Example](#example-3)
-  * [Logging HOWTO](#logging-howto)
-    + [Example](#example-4)
-  * [Consistently use `suggest_float`](#consistently-use-suggest_float)
-    + [Good Example](#good-example-2)
-    + [Bad Example](#bad-example-2)
-
 # General Rules
 
 - We follow the coding style defined by [PEP 8](https://www.python.org/dev/peps/pep-0008/).
@@ -140,9 +114,7 @@ Similarly, prefer `pytest.raises` for testing expected errors.
 
 ## Docstrings
 
-Basically, we follow [Example Google Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html).
-
-### Note: Main differences from [Example Google Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
+We follow [Example Google Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) with a couple of exceptions:
 
 - Add `Example:` sections.
 - ``Args`` and ``Attributes`` sections always start with a new line.
@@ -150,7 +122,7 @@ Basically, we follow [Example Google Style Python Docstrings](https://sphinxcont
 - The `__init__` method must be documented in the class level docstring, not as a docstring on the `__init__` method.
 - Use sphinx-style links to Python objects.
 
-### Example
+#### Example
 
 ```python
 def example_function(param1: int, param2: str) -> bool:
@@ -259,32 +231,38 @@ class ExampleClass(object):
         return True
 ```
 
-## Write `versionadded` directive to the doc of new features
+Some practices in Optuna are listed below.
 
-Please refer to [the Sphinx document](https://www.sphinx-doc.org/en/master/usage/restructuredtext/directives.html#directive-versionadded) for the detail of the directive.
+### Exceptions
+This section is optional and should be used carefully. It should be documented if any of the followings:
 
-### Example
+- An error is non-obvious. Documentation helps users to understand what happens.
+- An exception is expected to be caught in usercode. Documentation helps users to know what exception they should catch.
+- When we indicate specifications. We may document exceptions typically in base classes.
+
+#### Good Example
 
 ```python
-class Foo:
-    """This is Foo class.
-   
-     .. versionadded:: 0.18.0
+def some_function(x: float):
+   """
+   Args:
+       x: positive real number
 
-    """
+   """
+```
 
-    def bar(self, baz=None):
-        """This is bar method.
-         
-        .. versionadded:: 0.19.0
+#### Bad Example
 
-        Args:
-            baz:
-                This is baz argument.
+```python
+def some_function(x: float):
+   """
+   Args:
+       x: positive real number
 
-                .. versionadded:: 0.20.0
+   Raises:
+       :exc:`ValueError`: x is negative
 
-        """
+   """
 ```
 
 ## Experimental Feature
@@ -356,7 +334,7 @@ class _StudyOptimize(_BaseCommand):
 
 # Warn the exceptional sampler is used for the `CmaEsSampler` due to out of bounds, then use `optuna.logging.Logger.warnings()`.
 # https://github.com/optuna/optuna/blob/4d6e1c7e5f163744136dd1b67593d03cb977bc0f/optuna/samplers/_cmaes.py
-_logger = logging.get_logger(__name__)
+_logger = logging.get_logger(__name__).
 
 
 class CmaEsSampler(BaseSampler):
