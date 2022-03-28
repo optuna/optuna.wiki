@@ -343,7 +343,7 @@ class _StudyOptimize(_BaseCommand):
 
 # Warn the exceptional sampler is used for the `CmaEsSampler` due to out of bounds, then use `optuna.logging.Logger.warnings()`.
 # https://github.com/optuna/optuna/blob/4d6e1c7e5f163744136dd1b67593d03cb977bc0f/optuna/samplers/_cmaes.py
-_logger = logging.get_logger(__name__).
+_logger = logging.get_logger(__name__)
 
 
 class CmaEsSampler(BaseSampler):
