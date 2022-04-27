@@ -1,6 +1,6 @@
 [under construction]
 
-This page explains how to create a alembic revision file for upgrading the schema of RDB storage.
+This page explains how to create an alembic revision file for upgrading the schema of RDB storage.
 
 # Create migration script
 
