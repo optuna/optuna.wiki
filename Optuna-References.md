@@ -6,6 +6,7 @@ This page lists archived Optuna references in PDF.
 
 ### v3
 
+- [v3.0.0-b1](https://github.com/optuna/optuna/files/8857667/optuna-readthedocs-io-en-v3.0.0-b1.pdf)
 - [v3.0.0-b0](https://github.com/optuna/optuna/files/8830229/optuna-readthedocs-io-en-v3.0.0-b0.pdf)
 - [v3.0.0-a2](https://github.com/optuna/optuna/files/8830723/optuna-readthedocs-io-en-v3.0.0-a2.pdf)
 - [v3.0.0-a1](https://github.com/optuna/optuna/files/8830722/optuna-readthedocs-io-en-v3.0.0-a1.pdf)
