@@ -18,7 +18,6 @@ This page lists archived Optuna references in PDF.
 - [v2.9.1](https://github.com/optuna/optuna/files/8830719/optuna-readthedocs-io-en-v2.9.1.pdf)
 - [v2.9.0](https://github.com/optuna/optuna/files/8830718/optuna-readthedocs-io-en-v2.9.0.pdf)
 - [v2.8.0](https://github.com/optuna/optuna/files/8830717/optuna-readthedocs-io-en-v2.8.0.pdf)
-- [v2.0.0-rc0](https://github.com/optuna/optuna/files/8830708/optuna-readthedocs-io-en-v2.0.0-rc0.pdf)
 - [v2.7.0](https://github.com/optuna/optuna/files/8830716/optuna-readthedocs-io-en-v2.7.0.pdf)
 - [v2.6.0](https://github.com/optuna/optuna/files/8830715/optuna-readthedocs-io-en-v2.6.0.pdf)
 - [v2.5.0](https://github.com/optuna/optuna/files/8830714/optuna-readthedocs-io-en-v2.5.0.pdf)
@@ -27,6 +26,7 @@ This page lists archived Optuna references in PDF.
 - [v2.2.0](https://github.com/optuna/optuna/files/8830711/optuna-readthedocs-io-en-v2.2.0.pdf)
 - [v2.1.0](https://github.com/optuna/optuna/files/8830710/optuna-readthedocs-io-en-v2.1.0.pdf)
 - [v2.0.0](https://github.com/optuna/optuna/files/8830709/optuna-readthedocs-io-en-v2.0.0.pdf)
+- [v2.0.0-rc0](https://github.com/optuna/optuna/files/8830708/optuna-readthedocs-io-en-v2.0.0-rc0.pdf)
 
 ### v1 and earlier
 
