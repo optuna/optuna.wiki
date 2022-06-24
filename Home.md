@@ -3,7 +3,7 @@ Welcome to the Optuna developer's wiki!
 - [[Coding Style Conventions]]
 - [[Benchmarks with Kurobako]]
 - [[Deprecation Policy]]
-- [[Test Guidelines]]
+- [[Test Policy]]
 - [[Code Review Guidelines]]
 
 Now, we are working on the V3 major release. Please take a look at our roadmap.
