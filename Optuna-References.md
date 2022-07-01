@@ -14,6 +14,7 @@ This page lists archived Optuna references in PDF.
 
 ### v2
 
+- [v2.10.1](https://github.com/optuna/optuna/files/9024443/optuna-readthedocs-io-en-v2.10.1.pdf)
 - [v2.10.0](https://github.com/optuna/optuna/files/8830720/optuna-readthedocs-io-en-v2.10.0.pdf)
 - [v2.9.1](https://github.com/optuna/optuna/files/8830719/optuna-readthedocs-io-en-v2.9.1.pdf)
 - [v2.9.0](https://github.com/optuna/optuna/files/8830718/optuna-readthedocs-io-en-v2.9.0.pdf)
