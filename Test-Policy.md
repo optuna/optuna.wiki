@@ -57,3 +57,11 @@ A coverage report is uploaded to [CodeCov](https://app.codecov.io/gh/optuna/optu
 
 ## Performance Testing
 The [optuna/benchmarks](https://github.com/optuna/optuna/tree/master/benchmarks) directory contains the scripts to evaluate optimization performance of sampling/pruning algorithms. Using those scripts, we try to ensure that no performance degradation occurs, whenever a pull request has any impact on existing Optuna algorithms. In addition, when a new algorithm is implemented, we compare its performances with those of existing algorithms and carefully discuss the advantages of merging the new one.
+
+## Visualization Modules
+
+In Optuna, [optuna.visualization](https://optuna.readthedocs.io/en/stable/reference/visualization/index.html) modules are tested with unit testing and visual regression testing. Unit testing generally focuses on the verification of a small unit of source code, like a method or a function. Visual regression testing is better suited for verifying the entire logic, including visualization libraries such as `plotly` and `matplotlib`.
+
+For visual regression testing, [optuna-visualization-regression-tests](https://github.com/optuna/optuna-visualization-regression-tests), our own testing tool, is used. It continuously runs on CircleCI, so that a PR author and reviewers can visually check images from the link located on the status bar of pull requests.
+
+![link-visual-regression-testing](https://user-images.githubusercontent.com/5564044/176819480-1a3c2792-60ea-4700-9596-303960fed545.png)
