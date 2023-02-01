@@ -349,7 +349,6 @@ _logger = logging.get_logger(__name__)
 class CmaEsSampler(BaseSampler):
     ...
      def _log_independent_sampling(self, trial: FrozenTrial, param_name: str) -> None:
-
         self._logger.warning(
             "The parameter '{}' in trial#{} is sampled independently "
             "by using `{}` instead of `CmaEsSampler` "
