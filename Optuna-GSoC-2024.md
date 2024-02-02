@@ -1,0 +1,90 @@
+# Optuna
+[Optuna](https://github.com/optuna/optuna) is an open source hyperparameter optimization framework to automate hyperparameter search. Optuna features 1. define-by-run interface for defining search spaces, 2. state-of-the-art algorithms to efficiently search large spaces and prune unpromising trials for faster results, and 3. easy parallelization for hyperparameter searches over multiple threads or processes without modifying code.
+
+Optuna is participating in GSoC 2024 as a member of NumFOCUS.
+
+## Getting Started
+For coding on Optuna, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. If you're interested in applying, we recommend you take a look at the Optuna github repository, and try your hand at some of the Contribution Welcome labeled issues. We will evaluate applications largely based on their contributions to Optuna and other open source projects.
+
+To contact us, please email us at optuna@preferred.jp
+
+## Projects
+* Optuna: The Next Generation of Hyperparameter Optimization Software
+* Kurobako: Maintainable Performance Benchmark Tooling for Optimization Algorithms
+
+Feel free to come up with your own project that did not fall into any of the ones proposed above. We are keen to hear your ideas on how the Optuna ecosystem can be improved.
+### Optuna: The Next Generation of Hyperparameter Optimization Software
+
+#### Description
+
+Optuna is widely accepted in the community as a hyperparameter optimization tool. In recent years, it has been used not only for hyperparameter optimization but also for various black-box optimizations. We, the developers, want to apply Optuna to various new applications such as LLM and material exploration. In addition, there are countless features we want to achieve, such as supporting new algorithms and optimization paradigms, improving the usability of existing features, and refactoring. Why don't you join in the development of Optuna and challenge the forefront of the most advanced black box optimization tools?
+
+
+#### Expected outcomes
+
+You will take part in reaching the above goal. The project may extend the applicability of Optuna. You will be dealing with one of the tasks that are not yet completed. Here are some important tasks.
+
+Develop integrations for large language model (LLM) fine-tuning
+Develop integrations for active learning
+
+You are also free to take whatever tasks you like according to your own interests, or come up with your own.
+
+#### Why this is cool
+
+You will work with the Optuna committers and contributors to develop key items of Optuna. The actual work requires advanced coding skills and communication skills to facilitate discussions. Also, each development item requires its own domain knowledge, i.e., LLM and algorithms for active learning and black-box optimization. It is of course welcome to have such knowledge beforehand, but it is also a great opportunity to acquire such knowledge through development.
+
+#### Requirements
+Minimum
+
+Software development experience using Python
+High work morale and communication skills
+
+Preferred
+
+Software development experience in teams
+Knowledge/experience of LLM/active learning
+Knowledge of RDB (MySQL, PostgreSQL, SQLite), error handling and unit-testing
+Knowledge/experience with Bayesian optimization, hyperparameter optimization and black-box optimization
+
+#### Mentors
+@HideakiImamura, @not522
+
+#### Size of project
+175h
+
+#### Difficulty
+High
+### Kurobako: Performance Benchmark Tool for Optimization Algorithms
+#### Description
+Optuna supports a wide range of black-box optimization algorithms and we need to maintain the performance of these algorithms while integrating new functionalities in our daily development. Yet, it is often challenging to monitor their performance only with unit tests. For instance, altering the default values of a constructor argument or some internal logic might degrade optimization performance without clearly exhibiting a bug. Even simple refactoring could potentially lead to such performance degradation. Hence, continuous benchmarking is essential to avoid performance degradation.
+
+Optuna uses a Rust-based tool named [Kurobako](https://github.com/optuna/kurobako) originally developed by one of Optuna's core maintainers for the benchmarking purpose. Kurobako offers various benchmark problems for black-box optimization and provides a command-line interface to test black-box optimization algorithms on the problems. The evaluation of Optuna’s algorithms using Kurobako allows us to continually keep track of their performance, which can assist in determining whether a change should be modified.
+
+Although Kurobako has already been used in our team for a long time, it still has some problems. The most prominent issue relates to the communication between Python and Rust, which is designed to send and receive JSON format data via standard error and standard output invoked by subprocess. This design hinders developers from simply using debug logs. Another challenge stems from Kurobako being written in Rust, creating a barrier for the majority of Optuna community developers and making it hard for them to contribute to Kurobako’s development. To overcome these issues, you will work on the migration of Kurobako from Rust to Python or the development of Python bindings of Kurobako so that we can leverage the existing codebase.
+
+#### Expected Outcomes
+After the project, the maintenance of Kurobako by the Optuna community and its usability with debug logs will be significantly improved. We recommend initiating the project by either rewriting Kurobako in Python or entirely redeveloping it. In addition, the project scope may be extended to incorporate new functionalities or to enhance the user experience. Tasks may also involve integration with GitHub Actions and Optuna’s CI. Any suggestions from your side are also welcome.
+
+#### Why this is cool
+You get to work with multiple programming languages and contribute to enhancing the overall experience of  numerous Optuna developers. Development operations are critical for the efficient management of large open-source projects and you will gain this skill working with our team. The experience and the skills gained during the project can be invaluable for many other projects in your engineering career. Moreover, you will establish strong connections with engineers in one of Japan's leading startups.
+
+#### Requirements
+Minimum
+
+* Software development experience using Python
+* High work morale and communication skills
+
+Preferred
+
+* Software development experience in teams
+* Knowledge/experience with Bayesian optimization, hyperparameter optimization and black-box optimization, and benchmarking
+* Skill to read and understand Rust code
+
+#### Mentors
+@nabenabe0928, @y0z
+
+#### Size of project
+175h
+
+#### Difficulty
+Medium
