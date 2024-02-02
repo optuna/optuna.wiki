@@ -13,7 +13,7 @@ To contact us, please email us at optuna@preferred.jp
 * Kurobako: Maintainable Performance Benchmark Tooling for Optimization Algorithms
 
 Feel free to come up with your own project that did not fall into any of the ones proposed above. We are keen to hear your ideas on how the Optuna ecosystem can be improved.
-### Optuna: The Next Generation of Hyperparameter Optimization Software
+### Optuna: The Next Generation Hyperparameter Optimization Software
 
 #### Description
 
