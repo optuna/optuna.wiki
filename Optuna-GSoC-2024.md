@@ -33,6 +33,33 @@ You can take a listed task or you can also propose a task based on your interest
 
 You will work with the Optuna committers and contributors to develop key items of Optuna. The actual work requires advanced coding skills and communication skills to facilitate discussions. Also, each development item requires the corresponding domain knowledge, i.e., black-box optimization, and LLM or algorithms for active learning. It is a great opportunity to acquire such knowledge through development although it is advantageous to have such knowledge beforehand.
 
+#### What we expect in your proposal
+
+We expect you to write:
+- specific usecases or problem setups, which you would like to tackle,
+- what libraries or algorithms we need to solve them,
+- challenges, which we may face, or missing features of Optuna when we tackle them,
+- the solutions to the challenges or the features to solve the issues, and
+- the interface and the internal design of the new features. 
+
+For this project, you have two options:
+1. to create (a) wrapper(s) of third-party libraries for Optuna to solve the problems of interest, or
+2. to directly implement (an) algorithm(s) in Optuna so that users can solve the problems.
+
+For the first option, you can check many examples in optuna-integration.
+For example, BoTorchSampler provides an option to optimize various problem setups using a Gaussian process-based sampler and LightGBMTuner enables users to yield optimized hyperparameters for LightGBM without letting users explicitly code its hyperparameter optimization.
+Note that the reason why we rely on the third-party libraries above is to reduce our maintenance cost by avoiding the re-implementation of the existing modules.
+If you come up with any ideas on how users can benefit from a new integration of a third library in combination with Optuna, please write a proposal based on your idea.
+
+The second option is, in principle, the same as the first option except you need to implement (an) algorithm(s) from scratch. This option is more challenging and you need to well-plan the timeline of your project.
+As mentioned above, it is not a bad idea to rely on third-party libraries if possible.
+However, if there are any potential issues, we may suffer, we may need to directly implement (an) algorithm(s) in Optuna.
+In this case, we would like you to write what exactly the potential issues are and what designs can avoid the issues.
+
+In summary, our question is what features you think we need to use LLM better in combination with Optuna, or how users can benefit from active learning in the Optuna interface.
+Plus, how should we implement such a feature?
+We expect you to write them in your proposal.
+
 #### Requirements
 Minimum
 
