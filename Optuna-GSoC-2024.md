@@ -29,8 +29,7 @@ Feel free to come up with a project that does not fall into any of the ones prop
 We are keen to hear your ideas on how the Optuna ecosystem can be improved.
 
 <details open>
-<summary>## 1. Optuna: The Next Generation Hyperparameter Optimization Software</summary>
-</detail>
+<summary>1. Optuna: The Next Generation Hyperparameter Optimization Software</summary>
 
 ### Description
 
@@ -99,6 +98,8 @@ Preferred
 
 ### Difficulty
 High
+
+</detail>
 
 ## 2. Kurobako: Performance Benchmark Tool for Optimization Algorithms
 ### Description
