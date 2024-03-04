@@ -99,7 +99,7 @@ Preferred
 ### Difficulty
 High
 
-</detail>
+</details>
 
 ## 2. Kurobako: Performance Benchmark Tool for Optimization Algorithms
 ### Description
