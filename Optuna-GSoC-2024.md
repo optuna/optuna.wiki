@@ -27,7 +27,7 @@ You will take part in reaching the above goal. The project may extend the applic
 - Develop integrations for large language model (LLM) fine-tuning, and
 - Develop integrations for active learning
 
-You are also free to take whatever tasks you like according to your own interests, or come up with your own.
+You can take a listed task or you can also propose a task based on your interest if you have any thoughts.
 
 #### Why this is cool
 
