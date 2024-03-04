@@ -28,7 +28,9 @@ To write a proposal, it is probably necessary to familiarize yourself with Optun
 Feel free to come up with a project that does not fall into any of the ones proposed above.
 We are keen to hear your ideas on how the Optuna ecosystem can be improved.
 
-## 1. Optuna: The Next Generation Hyperparameter Optimization Software
+<details open>
+<summary>## 1. Optuna: The Next Generation Hyperparameter Optimization Software</summary>
+</detail>
 
 ### Description
 
