@@ -1,5 +1,9 @@
 # Optuna
-[Optuna](https://github.com/optuna/optuna) is an open source hyperparameter optimization framework to automate hyperparameter search. Optuna features 1. define-by-run interface for defining search spaces, 2. state-of-the-art algorithms to efficiently search large spaces and prune unpromising trials for faster results, and 3. easy parallelization for hyperparameter searches over multiple threads or processes without modifying code.
+[Optuna](https://github.com/optuna/optuna) is an open-source hyperparameter optimization framework to automate hyperparameter search.
+The major features of Optuna are:
+1. define-by-run interface for defining search spaces,
+2. state-of-the-art algorithms to efficiently search large spaces and prune unpromising trials for faster results, and
+3. easy parallelization for hyperparameter searches over multiple threads or processes without modifying code.
 
 Optuna is participating in GSoC 2024 as a member of NumFOCUS.
 
