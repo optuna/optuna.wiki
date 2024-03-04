@@ -78,13 +78,13 @@ Plus, how should we implement such a feature?
 We expect you to write them in your proposal.
 
 ### Requirements
-Minimum
 
+#### Minimum
 * Software development experience using Python,
 * High work morale, and
 * communication skills
 
-Preferred
+#### Preferred
 
 * Software development experience in teams,
 * Knowledge/experience of LLM or active learning,
@@ -134,13 +134,12 @@ As migrating to Python implementation can slow down Kurobako significantly, it i
 
 
 ### Requirements
-Minimum
 
+#### Minimum
 * Software development experience using Python
 * High work morale and communication skills
 
-Preferred
-
+#### Preferred
 * Software development experience in teams
 * Knowledge/experience with Bayesian optimization, hyperparameter optimization and black-box optimization, and benchmarking
 * Skill to read and understand Rust code
