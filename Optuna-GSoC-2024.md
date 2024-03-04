@@ -28,8 +28,9 @@ To write a proposal, it is probably necessary to familiarize yourself with Optun
 Feel free to come up with a project that does not fall into any of the ones proposed above.
 We are keen to hear your ideas on how the Optuna ecosystem can be improved.
 
+## 1. Optuna: The Next Generation Hyperparameter Optimization Software
 <details open>
-<summary>1. Optuna: The Next Generation Hyperparameter Optimization Software</summary>
+<summary>Project Details</summary>
 
 ### Description
 
@@ -102,6 +103,9 @@ High
 </details>
 
 ## 2. Kurobako: Performance Benchmark Tool for Optimization Algorithms
+<details open>
+<summary>Project Details</summary>
+
 ### Description
 
 Optuna supports a wide range of black-box optimization algorithms and we need to maintain the performance of these algorithms while integrating new functionalities in our daily development. Yet, it is often challenging to monitor their performance only with unit tests. For instance, altering the default values of a constructor argument or some internal logic might degrade optimization performance without clearly exhibiting a bug. Even simple refactoring could potentially lead to such performance degradation. Hence, continuous benchmarking is essential to avoid performance degradation.
@@ -149,3 +153,5 @@ Preferred
 
 ### Difficulty
 Medium
+
+</details>
