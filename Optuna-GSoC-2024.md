@@ -96,6 +96,19 @@ After the project, the maintenance of Kurobako by the Optuna community and its u
 #### Why this is cool
 You get to work with multiple programming languages and contribute to enhancing the overall experience of  numerous Optuna developers. Development operations are critical for the efficient management of large open-source projects and you will gain this skill working with our team. The experience and the skills gained during the project can be invaluable for many other projects in your engineering career. Moreover, you will establish strong connections with engineers in one of Japan's leading startups.
 
+#### What we expect in your proposal
+
+We expect you to write:
+- the reasons why you think it is better to re-design Kurobako for Python from scratch or inherit the Rust design,
+- how the new design looks like for your choice, and
+- the timeline of your project.
+
+Basically, your options are limited to either two of them above, so we would like to know why you think which is better and how you would like to tackle this project.
+Even if we take over the Rust design, we would like to know your design idea because we need to somehow modify the Rust design.
+The design means to be class objects we need and what methods we need for each of them.
+As migrating to Python implementation can slow down Kurobako significantly, it is also advisable to think of how to suppress the slowdown.
+
+
 #### Requirements
 Minimum
 
