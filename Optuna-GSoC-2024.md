@@ -31,7 +31,7 @@ You can take a listed task or you can also propose a task based on your interest
 
 #### Why this is cool
 
-You will work with the Optuna committers and contributors to develop key items of Optuna. The actual work requires advanced coding skills and communication skills to facilitate discussions. Also, each development item requires its own domain knowledge, i.e., LLM and algorithms for active learning and black-box optimization. It is of course welcome to have such knowledge beforehand, but it is also a great opportunity to acquire such knowledge through development.
+You will work with the Optuna committers and contributors to develop key items of Optuna. The actual work requires advanced coding skills and communication skills to facilitate discussions. Also, each development item requires the corresponding domain knowledge, i.e., black-box optimization, and LLM or algorithms for active learning. It is a great opportunity to acquire such knowledge through development although it is advantageous to have such knowledge beforehand.
 
 #### Requirements
 Minimum
