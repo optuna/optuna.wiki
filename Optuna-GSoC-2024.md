@@ -24,8 +24,8 @@ Optuna is widely accepted in the community as a hyperparameter optimization tool
 
 You will take part in reaching the above goal. The project may extend the applicability of Optuna. You will be dealing with one of the tasks that are not yet completed. Here are some important tasks.
 
-Develop integrations for large language model (LLM) fine-tuning
-Develop integrations for active learning
+- Develop integrations for large language model (LLM) fine-tuning, and
+- Develop integrations for active learning
 
 You are also free to take whatever tasks you like according to your own interests, or come up with your own.
 
