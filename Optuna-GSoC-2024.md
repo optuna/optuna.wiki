@@ -8,7 +8,7 @@ The major features of Optuna are:
 Optuna is participating in GSoC 2024 as a member of NumFOCUS.
 
 ## Getting Started
-For coding on Optuna, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. If you're interested in applying, we recommend you take a look at the Optuna github repository, and try your hand at some of the Contribution Welcome labeled issues. We will evaluate applications largely based on their contributions to Optuna and other open source projects.
+For coding on Optuna, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. If you're interested in applying, we recommend you take a look at the Optuna GitHub repository and try your hand at some of the Contribution Welcome labeled issues. We will evaluate applications largely based on their contributions to Optuna and other open-source projects.
 
 To contact us, please email us at optuna@preferred.jp
 
@@ -16,7 +16,7 @@ To contact us, please email us at optuna@preferred.jp
 * Optuna: The Next Generation of Hyperparameter Optimization Software
 * Kurobako: Maintainable Performance Benchmark Tooling for Optimization Algorithms
 
-Feel free to come up with your own project that did not fall into any of the ones proposed above. We are keen to hear your ideas on how the Optuna ecosystem can be improved.
+Feel free to come up with a project that does not fall into any of the ones proposed above. We are keen to hear your ideas on how the Optuna ecosystem can be improved.
 ### Optuna: The Next Generation Hyperparameter Optimization Software
 
 #### Description
@@ -50,8 +50,8 @@ For this project, you have two options:
 1. to create (a) wrapper(s) of third-party libraries for Optuna to solve the problems of interest, or
 2. to directly implement (an) algorithm(s) in Optuna so that users can solve the problems.
 
-For the first option, you can check many examples in optuna-integration.
-For example, BoTorchSampler provides an option to optimize various problem setups using a Gaussian process-based sampler and LightGBMTuner enables users to yield optimized hyperparameters for LightGBM without letting users explicitly code its hyperparameter optimization.
+For the first option, you can check many examples in [optuna-integration](https://github.com/optuna/optuna-integration).
+For example, [BoTorchSampler](https://github.com/optuna/optuna-integration/blob/main/optuna_integration/botorch.py) provides an option to optimize various problem setups using a Gaussian process-based sampler and [LightGBMTuner](https://github.com/optuna/optuna-integration/blob/main/optuna_integration/_lightgbm_tuner/optimize.py) enables users to yield optimized hyperparameters for LightGBM without letting users explicitly code its hyperparameter optimization.
 Note that the reason why we rely on the third-party libraries above is to reduce our maintenance cost by avoiding the re-implementation of the existing modules.
 If you come up with any ideas on how users can benefit from a new integration of a third library in combination with Optuna, please write a proposal based on your idea.
 
