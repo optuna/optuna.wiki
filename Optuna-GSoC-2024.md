@@ -8,7 +8,10 @@ The major features of Optuna are:
 Optuna is participating in GSoC 2024 as a member of NumFOCUS.
 
 # Getting Started
-For coding on Optuna, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. If you're interested in applying, we recommend you take a look at the Optuna GitHub repository and try your hand at some of the Contribution Welcome labeled issues. We will evaluate applications largely based on their contributions to Optuna and other open-source projects.
+For coding on Optuna, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. If you're interested in applying, we recommend you take a look at the Optuna GitHub repository
+
+> [!TIP]
+> We will evaluate applications largely based on their contributions to open-source projects.
 
 > [!NOTE]
 > To contact us, please email us at automl@preferred.jp.
