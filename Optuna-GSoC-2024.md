@@ -36,15 +36,16 @@ You will work with the Optuna committers and contributors to develop key items o
 #### Requirements
 Minimum
 
-Software development experience using Python
-High work morale and communication skills
+- Software development experience using Python,
+- High work morale, and
+- communication skills
 
 Preferred
 
-Software development experience in teams
-Knowledge/experience of LLM/active learning
-Knowledge of RDB (MySQL, PostgreSQL, SQLite), error handling and unit-testing
-Knowledge/experience with Bayesian optimization, hyperparameter optimization and black-box optimization
+- Software development experience in teams,
+- Knowledge/experience of LLM or active learning,
+- Knowledge of RDB (MySQL, PostgreSQL, SQLite), error handling and unit-testing, and
+- Knowledge/experience with Bayesian optimization, hyperparameter optimization and black-box optimization
 
 #### Mentors
 @HideakiImamura, @not522
