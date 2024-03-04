@@ -28,7 +28,7 @@ To write a proposal, it is probably necessary to familiarize yourself with Optun
 Feel free to come up with a project that does not fall into any of the ones proposed above.
 We are keen to hear your ideas on how the Optuna ecosystem can be improved.
 
-## Optuna: The Next Generation Hyperparameter Optimization Software
+## 1. Optuna: The Next Generation Hyperparameter Optimization Software
 
 ### Description
 
@@ -39,8 +39,8 @@ Optuna is widely accepted in the community as a hyperparameter optimization tool
 
 You will take part in reaching the above goal. The project may extend the applicability of Optuna. You will be dealing with one of the tasks that are not yet completed. Here are some important tasks.
 
-- Develop integrations for large language model (LLM) fine-tuning, and
-- Develop integrations for active learning
+* Develop integrations for large language model (LLM) fine-tuning, and
+* Develop integrations for active learning
 
 You can take a listed task or you can also propose a task based on your interest if you have any thoughts.
 
@@ -51,11 +51,11 @@ You will work with the Optuna committers and contributors to develop key items o
 ### What we expect in your proposal
 
 We expect you to write:
-- specific usecases or problem setups, which you would like to tackle,
-- what libraries or algorithms we need to solve them,
-- challenges, which we may face, or missing features of Optuna when we tackle them,
-- the solutions to the challenges or the features to solve the issues, and
-- the interface and the internal design of the new features. 
+* specific usecases or problem setups, which you would like to tackle,
+* what libraries or algorithms we need to solve them,
+* challenges, which we may face, or missing features of Optuna when we tackle them,
+* the solutions to the challenges or the features to solve the issues, and
+* the interface and the internal design of the new features. 
 
 For this project, you have two options:
 1. to create (a) wrapper(s) of third-party libraries for Optuna to solve the problems of interest, or
@@ -78,16 +78,16 @@ We expect you to write them in your proposal.
 ### Requirements
 Minimum
 
-- Software development experience using Python,
-- High work morale, and
-- communication skills
+* Software development experience using Python,
+* High work morale, and
+* communication skills
 
 Preferred
 
-- Software development experience in teams,
-- Knowledge/experience of LLM or active learning,
-- Knowledge of RDB (MySQL, PostgreSQL, SQLite), error handling and unit-testing, and
-- Knowledge/experience with Bayesian optimization, hyperparameter optimization and black-box optimization
+* Software development experience in teams,
+* Knowledge/experience of LLM or active learning,
+* Knowledge of RDB (MySQL, PostgreSQL, SQLite), error handling and unit-testing, and
+* Knowledge/experience with Bayesian optimization, hyperparameter optimization and black-box optimization
 
 ### Mentors
 @HideakiImamura, @not522
@@ -98,7 +98,7 @@ Preferred
 ### Difficulty
 High
 
-## Kurobako: Performance Benchmark Tool for Optimization Algorithms
+## 2. Kurobako: Performance Benchmark Tool for Optimization Algorithms
 ### Description
 
 Optuna supports a wide range of black-box optimization algorithms and we need to maintain the performance of these algorithms while integrating new functionalities in our daily development. Yet, it is often challenging to monitor their performance only with unit tests. For instance, altering the default values of a constructor argument or some internal logic might degrade optimization performance without clearly exhibiting a bug. Even simple refactoring could potentially lead to such performance degradation. Hence, continuous benchmarking is essential to avoid performance degradation.
@@ -116,9 +116,9 @@ You get to work with multiple programming languages and contribute to enhancing 
 ### What we expect in your proposal
 
 We expect you to write:
-- the reasons why you think it is better to re-design Kurobako for Python from scratch or inherit the Rust design,
-- how the new design looks like for your choice, and
-- the timeline of your project.
+* the reasons why you think it is better to re-design Kurobako for Python from scratch or inherit the Rust design,
+* how the new design looks like for your choice, and
+* the timeline of your project.
 
 Basically, your options are limited to either two of them above, so we would like to know why you think which is better and how you would like to tackle this project.
 Even if we take over the Rust design, we would like to know your design idea because we need to somehow modify the Rust design.
