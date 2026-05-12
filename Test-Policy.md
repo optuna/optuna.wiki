@@ -44,19 +44,8 @@ Copying and pasting test code directly harms the code quality. To keep the code 
 
 
 ## Reproducibility
-A seed argument is provided if a sampler, pruner, or any other class/function has randomness. The reproducibility is tested in its unit tests. In principle, the reproducibility tests focus on only single-worker scenarios. Multi-worker scenarios need not be tested, because Optuna does not guarantee any reproducibility of parallel optimization. In addition, the reproducibility of optimization performance is not covered with unit tests but with the [performance benchmarks](https://github.com/optuna/optuna/tree/master/benchmarks).
+A seed argument is provided if a sampler, pruner, or any other class/function has randomness. The reproducibility is tested in its unit tests. In principle, the reproducibility tests focus on only single-worker scenarios. Multi-worker scenarios need not be tested, because Optuna does not guarantee any reproducibility of parallel optimization.
 
-
-## Coverage
-A coverage report is uploaded to [CodeCov](https://app.codecov.io/gh/optuna/optuna) for each pull request. Although we do not have a strict acceptance criteria of coverage scores, those values should be carefully checked to reconsider test cases and related software design, especially in the following cases:
-
-- the overall coverage score drastically decreases;
-- a class/module has extremely low coverage;
-- test cases do not cover specific branches of an if-statement.
-
-
-## Performance Testing
-The [optuna/benchmarks](https://github.com/optuna/optuna/tree/master/benchmarks) directory contains the scripts to evaluate optimization performance of sampling/pruning algorithms. Using those scripts, we try to ensure that no performance degradation occurs, whenever a pull request has any impact on existing Optuna algorithms. In addition, when a new algorithm is implemented, we compare its performances with those of existing algorithms and carefully discuss the advantages of merging the new one.
 
 ## Visualization Modules
 
