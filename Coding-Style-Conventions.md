@@ -4,9 +4,9 @@
   - As an exception, we extend the maximum line length to 99 characters.
 - We have some additional, project-specific conventions.
   - Please refer to the "Optuna Specific Conventions" section for the details.
-- We use type hints that are compatibility with Python 3.5:
+- We use type hints:
   - [PEP484](https://www.python.org/dev/peps/pep-0484/)  
-  - [Syntax cheat sheet](http://mypy.readthedocs.io/en/latest/cheat_sheet.html)
+  - [Syntax cheat sheet](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html)
 
 # Optuna Specific Conventions
 
@@ -283,9 +283,6 @@ Features that we consider as "experimental" include:
 For example, [`HyperbandPruner`](https://github.com/optuna/optuna/blob/master/optuna/pruners/_hyperband.py) was first implemented in [pr#809](https://github.com/optuna/optuna/pull/809) but got improved with the changes in a handful of pull requests such as [pr#1171](https://github.com/optuna/optuna/pull/1171) and [pr#1188](https://github.com/optuna/optuna/pull/1188).
 - Algorithms that haven't been benchmarked extensively thus may or may not be stable for some objective functions, i.e., basically works well.
 
-Features that we don't consider as "experimental" include:
-- Features whose interface could change in the future due to the change of their dependencies.  
-More specifically, integration modules such as [`PyTorchLightningPruningCallback`](https://github.com/optuna/optuna/blob/master/optuna/integration/pytorch_lightning.py) are not "experimental" in Optuna.
 
 ### Example
 
@@ -359,29 +356,5 @@ class CmaEsSampler(BaseSampler):
                 param_name, trial.number, self._independent_sampler.__class__.__name__
             )
         )
-    ...
-```
-
-## Consistently use `suggest_float`
-
-In docstrings and test cases, we prefer `suggest_float` to `suggest_uniform`, `suggest_loguniform` and `suggest_discrete_uniform`. See [pr#2344](https://github.com/optuna/optuna/pull/2344).
-
-### Good example
-
-```python
-def objective(trial: Trial) -> float:
-    x = trial.suggest_float("x", 0, 1)
-    y = trial.suggest_float("y", 1e-7, 1e-2, log=True)
-    z = trial.suggest_float("z", 0, 10, step=0.5)
-    ...
-```
-
-### Bad example
-
-```python
-def objective(trial: Trial) -> float:
-    x = trial.suggest_uniform("x", 0, 1)
-    y = trial.suggest_loguniform("y", 1e-7, 1e-2)
-    z = trial.suggest_discrete_uniform("z", 0, 10, q=0.5)
     ...
 ```
