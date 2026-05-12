@@ -2,6 +2,7 @@ Welcome to the Optuna developer's wiki!
 
 - [[Coding Style Conventions]]
 - [[Test Policy]]
+- [[RDB schema migration]]
 
 **Google Summer of Code**
 
