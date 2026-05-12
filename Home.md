@@ -3,7 +3,6 @@ Welcome to the Optuna developer's wiki!
 - [[Coding Style Conventions]]
 - [[Deprecation Policy]]
 - [[Test Policy]]
-- [[Code Review Guidelines]]
 
 **Google Summer of Code**
 
