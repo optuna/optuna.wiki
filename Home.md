@@ -1,7 +1,6 @@
 Welcome to the Optuna developer's wiki!
 
 - [[Coding Style Conventions]]
-- [[Benchmarks with Kurobako]]
 - [[Deprecation Policy]]
 - [[Test Policy]]
 - [[Code Review Guidelines]]
