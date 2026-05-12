@@ -1,4 +1,4 @@
-[under construction]
+[Not maintained]
 
 This page lists archived Optuna references in PDF.
 
